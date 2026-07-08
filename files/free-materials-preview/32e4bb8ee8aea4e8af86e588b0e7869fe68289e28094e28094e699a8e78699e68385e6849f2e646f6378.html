@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2从认识到熟悉——晨熙情感</title>
+  <style>
+    :root { --ink:#20242c; --muted:#6b7280; --line:#e5e7eb; --brand:#0b63ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; color:var(--ink); background:#f6f4ec; font-family:"PingFang SC","Microsoft YaHei","Avenir Next",sans-serif; }
+    .viewer-shell { max-width:980px; margin:30px auto; padding:44px 54px; background:#fff; border-radius:24px; box-shadow:0 24px 80px rgba(31,41,51,.12); }
+    .viewer-top { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; margin-bottom:28px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    h1 { margin:0; font-size:34px; line-height:1.25; letter-spacing:-.03em; }
+    .viewer-meta { margin-top:8px; color:var(--muted); font-size:14px; }
+    .viewer-back { flex:0 0 auto; color:#fff; background:var(--brand); padding:10px 14px; border-radius:999px; text-decoration:none; font-weight:800; }
+
+
+    .viewer-search { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 99999; display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: 10px; align-items: center; width: min(1120px, calc(100vw - 32px)); padding: 12px; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 18px 48px rgba(31,41,51,.18); backdrop-filter: blur(16px); }
+    body.search-collapsed .viewer-search { display: none; }
+    .viewer-search-toggle { position: fixed; top: 18px; right: 18px; z-index: 100000; min-height: 42px; padding: 0 16px; color: #fff; background: var(--brand); border: 0; border-radius: 999px; cursor: pointer; font-weight: 900; box-shadow: 0 12px 30px rgba(11,99,255,.24); }
+    body:not(.search-collapsed) .viewer-search-toggle { display: none; }
+    .viewer-search input { width: 100%; min-height: 48px; padding: 0 20px; color: var(--ink); background: #fbfaf5; border: 1px solid var(--line); border-radius: 999px; outline: none; font: inherit; font-weight: 800; }
+    .viewer-search input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(11,99,255,.12); }
+    .viewer-search button { min-height: 44px; padding: 0 16px; color: var(--brand); background: #eef4ff; border: 1px solid rgba(11,99,255,.18); border-radius: 999px; cursor: pointer; font-weight: 900; white-space: nowrap; }
+    .viewer-search button.viewer-search-hide { color: #8a5310; background: #fff7e6; border-color: #f1d39a; }
+    .viewer-search-count { min-width: 82px; color: var(--muted); font-size: 14px; font-weight: 900; text-align: center; white-space: nowrap; }
+    mark.search-hit { padding: 1px 3px; color: inherit; background: #ffe66d; border-radius: 4px; }
+    mark.search-hit.active { color: #fff; background: #f97316; box-shadow: 0 0 0 3px rgba(249,115,22,.18); }
+
+    .viewer-body { font-size:18px; line-height:1.85; overflow-wrap:anywhere; }
+    .viewer-body img { max-width:100%; height:auto; }
+    .viewer-body table { width:100%; border-collapse:collapse; }
+    .viewer-body td,.viewer-body th { border:1px solid var(--line); padding:8px; vertical-align:top; }
+    pre { white-space:pre-wrap; word-break:break-word; padding:18px; background:#f8fafc; border:1px solid var(--line); border-radius:14px; }
+    .fallback { padding:18px; background:#fff7ed; border:1px solid #fed7aa; border-radius:14px; }
+    .fallback a { color:var(--brand); font-weight:800; }
+    @media (max-width: 760px) { .viewer-shell { margin:0; border-radius:0; padding:24px 18px; } .viewer-top { display:block; } .viewer-back { display:inline-block; margin-top:14px; } h1 { font-size:26px; } }
+
+
+      .viewer-search { top: 10px; width: calc(100vw - 20px); grid-template-columns: 1fr 1fr 1fr; border-radius: 24px; }
+      .viewer-search input { grid-column: 1 / -1; min-height: 44px; }
+      .viewer-search-count { grid-column: 1 / 2; text-align: left; }
+      .viewer-search button { min-height: 40px; padding: 0 10px; }
+      .viewer-search-toggle { top: 12px; right: 12px; }
+
+
+  </style>
+</head>
+<body>
+  <main class="viewer-shell">
+    <header class="viewer-top">
+      <div>
+        <h1>2从认识到熟悉——晨熙情感</h1>
+        <div class="viewer-meta">在线预览 · 来源文件：2从认识到熟悉——晨熙情感.docx</div>
+      </div>
+      <a class="viewer-back" href="../../index.html#/文档目录-免费领取情感资料">返回资料页</a>
+    </header>
+
+
+    <section class="viewer-search" role="search" aria-label="文档内容搜索">
+      <input id="viewerSearchInput" type="search" placeholder="搜索本文内容，输入关键词后自动高亮" autocomplete="off" />
+      <button id="viewerSearchPrev" type="button">上一处</button>
+      <button id="viewerSearchNext" type="button">下一处</button>
+      <span id="viewerSearchCount" class="viewer-search-count">0 处</span>
+      <button id="viewerSearchHide" class="viewer-search-hide" type="button">隐藏</button>
+    </section>
+    <button id="viewerSearchShow" class="viewer-search-toggle" type="button">展开搜索</button>
+    <article class="viewer-body">
+<p class="p1">兄弟，你好，我是晨熙情感，很高兴你能看这篇文章</p>
+<p class="p1">我先做下自我介绍：</p>
+<p class="p1">我从事情感教育行业已经有五年的时间了，至今为止，已经帮助超过3500名单身男性脱单</p>
+<p class="p1">目前是：《晨熙情感创始人》《ACI高级心理咨询师》《NLP高级执行师》《国家婚恋咨询师》</p>
+<p class="p1">经历：2014年接触恋爱学，深度研究过《M3模型》《五步陷阱》等等玩法</p>
+<p class="p1">自创课程有《魅惑术》《控心禁术》《最懂女人心》等等高阶技术</p>
+<p class="p1">擅长：快速吸引，长期关系，多重关系维护，快速打造个人魅力</p>
+<p class="p1">教学风格：以实战为主，理论为辅，不断的复制成功结果就会越来越成功</p>
+<p class="p1">我的微信是——晨熙情感</p>
+<p class="p1">下面进入文章的正题：</p>
+<p class="p2"><b>加微信：hlwcy608</b></p>
+<p class="p3"><b>第二节课：从认识到熟悉<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">技巧并不能改变你自身，不能让你更加的有魅力，但是，技巧能给你带来结果。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">很多人想知道，魅力究竟如何建立一一究竟是通过不停的心里暗示，还是有的人天生就有，有的人天生就没有的。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">许多学员一开始认为，只要自身技巧或者惯例过硬，就会让女生彻底爱上自己。所以很多人开始不停的学习技巧和惯例。但是慢慢的发现，技巧都是最表象的东西，真正你是什么样的男人，女人能迅速看穿。再后来，当我真正可以什么都不做就让女孩子喜欢上我时，我才能感受到魅力的精髓。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">可是，这里有一个无法改变的悖论。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">如果你是一个初学者，你没有任何成功，你去学习一本教你如何变得更有魅力的心态建设书籍时，你能看懂，甚至能给你带来震撼，可是，真正你能融会贯通、读懂深意，只是在你学有所成的时候。也就是说，单纯的谈魅力提升，无法在一开始帮助到你。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">举例：一个农夫如何变成王子，建立王子的心态?<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">但是，真正魅力的建立，第一步就是不停的获得成功，不停的懂得应该如何去做！我们都知道，自信是魅力的基石，可是，如果你完全不会做，如果你从来没有在恋爱社交上取得成功，那么你的自信何来？自信与魅力源于源源不断的成功与经历。在你学习的初期，知道怎么去做的实操技巧，将技巧发挥到极致，能够加速你成长的脚步，并提升你的魅力。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p7"><br></p>
+<p class="p8"><b>1. 认识女性的途径与方法<span class="Apple-converted-space"> </span></b></p>
+<p class="p4"><b>生活中的搭讪<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">生活中的搭讪主要分成两大类，一类是街头搭讪，一类是酒吧搭讪。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>街头搭讪：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4"><b>直接开场模型：<span class="Apple-converted-space"> </span></b></p>
+<p class="p9">第一步：直接表明用意<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“hey！你好，我刚刚经过你身边，看到你后，觉得你很漂亮，所以特地过来和你认识一下。”<span class="Apple-converted-space"> </span></p>
+<p class="p10">【这个过程要显得自然大方得体，而且需要面带微笑。先说 hey，并且挥动手让她看到，<span class="Apple-converted-space"> </span></p>
+<p class="p10">之后当她注意到你后，你再把后面那句话说出去即可。】<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9">第二步：发挥自己的语言能力展开话题<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“你是在这边等朋友么？哎，我朋友上厕所真够久的。”or“你们是过来这边准<span class="Apple-converted-space"> </span></p>
+<p class="p4">备下午茶的么？”等等。</p>
+<p class="p10">【展开话题要紧跟开场白，因为如果你说完开场白，想请求她的同意的话，其实这个时候的感觉是非常尴尬和不自然的。所以，我们反正是需要认识她的，根本不需要她同不同意，我们直接抛出话题去闲聊。闲聊最好控制在 3 到 5 个来回即可，而且语气要显得轻松自然有趣是最好的。】<span class="Apple-converted-space"> </span></p>
+<p class="p11"><br></p>
+<p class="p9">第三步：终止谈话<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“我朋友应该快回来了，呆会还要和他去看电影。”or“快乐的时光总是短暂的，又到了和你说拜拜的时候了。我还有点事哦，要走先了。”<span class="Apple-converted-space"> </span></p>
+<p class="p10">【要用有趣自信的语气说出这句话。而且要主动说出来，毕竟刚认识的两个人很难能够有很多话题，所以我们要主动把这种尴尬终止。】<span class="Apple-converted-space"> </span></p>
+<p class="p9">第四步：收号<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“不如留个微信吧。看你这么会吃，以后有好吃的东西我们还要互相交流的。”<span class="Apple-converted-space"> </span></p>
+<p class="p10">【说的同时就拿出手机，打开微信的添加好友窗口，并递给她即可。如果她稍微有点拒<span class="Apple-converted-space"> </span></p>
+<p class="p10">绝，那我们就再三要求下，一般都能收到号，只要你保证整个过程的语气是轻松自然得体大<span class="Apple-converted-space"> </span></p>
+<p class="p10">方就可以了。添加后最好再说句：看看你微信有没反应先，有时候不知道为什么请求会发不<span class="Apple-converted-space"> </span></p>
+<p class="p10">出去的。然后确定当面添加了就可以了。】<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>话题开场模型：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">这个就比较简单，只需要把直接开场模型的第一步改成一个你们刚好在做的事情或者想问的一些东西就可以了。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p9">例如在咖啡店里可以说：“想问下你这杯咖啡叫什么名字，感觉挺好喝的样子。”等等。<span class="Apple-converted-space"> </span></p>
+<p class="p12"><br></p>
+<p class="p9">例如在书店里可以说：“想问下你这本书叫什么名字？”等等。<span class="Apple-converted-space"> </span></p>
+<p class="p4">通过一些简单的问题，从而让两个人很自然的说上话就可以了，接下来就按照直接开场模型的二三四步走就差不多了。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><b></b><br></p>
+<p class="p13">加入禁术联盟，轻松让女神倒追</p>
+<p class="p14"><br></p>
+<p class="p13">人总要在毕业的时候，才突然真正爱上学校；总是在快要结束的时候才想要好好开始；总要在不会爱的时候，才想到自己还没脱单。</p>
+<p class="p13">逝去的青春一去不复返，而最让人措手不及的是我们还未配好剑，出门便已是江湖了。</p>
+<p class="p13">“我们一直在等待中错过，犹豫中丢失，直到最后尘埃落定，一切都脱离了自己可掌控的范围，才发现自己连遗憾都没有资格。</p>
+<p class="p14"><br></p>
+<p class="p13">最让人遗憾的莫过于当我们遇到爱的时候，当好有把握住爱的能力</p>
+<p class="p14"><br></p>
+<p class="p14"><br></p>
+<p class="p14"><br></p>
+<p class="p14"><br></p>
+<p class="p14"><br></p>
+<p class="p4"><b>酒吧搭讪：<span class="Apple-converted-space"> </span></b></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">第一步：喝一杯惯例<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“hey，你好。我刚刚和朋友玩游戏赢了，所以有机会来和你喝一杯。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">【面带微笑，保持自信的语气，走上去即可。说完后直接拿酒杯和她们碰杯就可以了。千万不要等待同意，一般陌生人出现，就会给人一种先拒绝在说的感觉在】<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">第二步：发挥自己语言能力展开话题及一个小惯例<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">我：“看你们样子，估计是经常过来玩的，有种很面熟的感觉。”balabala<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">我：“不过朋友说必须要玩大话骰玩赢你才可以走。”（最后没话题的时候说）<span class="Apple-converted-space"> </span></p>
+<p class="p4">【喝完酒后，根据她们的回答来拓展话题，语气要阴阳顿挫，附带一些表情是最好的，这样会显得比较有趣，毕竟女生在酒吧里不喜欢和无聊的人玩，来回 1 到 2 个回合即可。然后你再把小惯例话术讲出来，和她玩几盘，头几盘尽量输，这样才能玩多几盘有更多交流】</p>
+<p class="p4"><b>第三步：假性离开<span class="Apple-converted-space"> </span></b></p>
+<p class="p5"><b></b><br></p>
+<p class="p4">我：“我感觉到朋友在呼唤我了，那我先回去陪朋友，很高兴认识你。”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">【这个时候有些女生会帮你倒酒继续喝一杯，反正喝不喝都没关系，说完就主动离开就<span class="Apple-converted-space"> </span></p>
+<p class="p4">好了。千万不要邀约过来一起玩，因为我想展现无需求感，除非你真的能感觉得到女性有一<span class="Apple-converted-space"> </span></p>
+<p class="p4">丝被你吸引，想过去你那边玩。】<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">第四步：15 分钟后再到女性身边搭讪<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">我：“哎。先喝一杯再说吧。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女：“哈哈。又赢了过来喝吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“哈哈，他们确实在玩游戏定输赢，好笨啊。而我就偷偷的直接过来和你喝了。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女：“balabala。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">我：“哈哈那不如一起过来玩吧，不然我等等又要跑过来了。”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">【面带笑容，一定要用比较有趣的语气去说。在你说完“哎”的时候，需要低头摇摇头，并在笑。然后再说“先喝一杯在说”。一般我会选择正在无聊玩手机的女生组合去搭讪，这样他们的应邀几率也会大大提升。】<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>微信陌陌中的搭讪：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">其实发什么不是太重要，重要的是第一节课中的展示面设计好，那就会比较容易通过。如果非要用一句开场白，那我会用：“有没人说过你眼睛里藏着钩子[微笑]。”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><b><span class="Apple-converted-space">           </span></b></p>
+<p class="p5"><b><span class="Apple-converted-space">                         </span></b></p>
+<p class="p4"><b>克服搭讪焦虑方法<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">1， 你应该先每天向十个陌生人问路，直至习惯。<span class="Apple-converted-space"> </span></p>
+<p class="p4">2， 习惯第一步后，向十个美女陌生人问路，直至习惯。<span class="Apple-converted-space"> </span></p>
+<p class="p4">3， 习惯第二步后，问路完再问一句——你很漂亮，你叫什么名字，可以认识一下吗？<span class="Apple-converted-space"> </span></p>
+<p class="p4">4， 习惯第三步后，可以再多问一句——我能留你的电话号码吗？<span class="Apple-converted-space"> </span></p>
+<p class="p4">以此层层加深。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">记住，一定要循序渐进，因为你现在已经很焦虑，你需要建立自信，而如果要你一步到位，反而是摧毁了你的自信。当然，如果你听了还是不去实践，还继续研究各种解决焦虑的源头，那么我说了也是白说，毕竟，解决交际焦虑根本不是动动键盘就能解决的。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p8"><b>2. 手机号&amp;微信号只是个机会，竖立正确的心态<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">首先你必须认识到这一点：不管你在获得“号码”上面如何出色，结果永远不会是绝对“完美的”。也许你做得很好，在正确的时间里发短信或者打电话给她，但是她可能仍然不回复。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">关键是要认识到，你根不知道她的生活发生了什么事情。她可能有了男友但是她没有提起；也许她的手机丢了；也许她非常忙；也许她家里昨天有了变故；等等，原因不胜枚举。<span class="Apple-converted-space"> </span></p>
+<p class="p4">所以，千万不要假设每一次的“对方不回应”，是由你技术的失败或是因为她看到你身上的某些缺点。其实，很多时候，原因并不在你身上。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">举例子：连续发信息 1 个月，每四天 1 次，都没回复我的例子。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">这些事情并不是每天都会出现在生活里，我举这个例子也不是每个女生都这样，而是，如果你将所有女生的“无回应”的原因都归结在你自己的身上，不仅你会做出错误的判断，也会错过很多很多机会。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>获得电话号&amp;微信号后，你的最终目标是：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">1、将号码变成约会。<span class="Apple-converted-space"> </span></p>
+<p class="p4">2、建立吸引和舒适感。<span class="Apple-converted-space"> </span></p>
+<p class="p4">3、通过这些号码来与对方真正的发生一段关系。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>遵循以下两点，可以让你事半功倍：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4"><b>1. 做出邀约计划或者试探：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">大部分男人在邀约的时候犯下错误，就是通过他们的身体语言、声调将约会提议变<span class="Apple-converted-space"> </span></p>
+<p class="p4">成了一种很紧张严肃的过程。这会造成一种印象，就是你会给她带来一个正式的、求结<span class="Apple-converted-space"> </span></p>
+<p class="p4">果的、高压力的约会，而美女往往倾向于逃脱这种感觉。<span class="Apple-converted-space"> </span></p>
+<p class="p4"><b>2. 你需要不断升温<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">比如你和一个女生在一次约会或者聚会中互相吸引，但是，如果接下来的两个星期<span class="Apple-converted-space"> </span></p>
+<p class="p4">里你们都只是随便寒暄。你很可能会失掉和她一起的机会。因为她会把这种“安全的关<span class="Apple-converted-space"> </span></p>
+<p class="p4">系”当做是一种你们关系的必然。<span class="Apple-converted-space"> </span></p>
+<p class="p15"><b>3. 正确的初期联系及开场白<span class="Apple-converted-space"> </span></b></p>
+<p class="p16"><b>开启首次联系：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">应该打电话还是发微信呢？大部分情况下发信息会更加合适。原因如下：<span class="Apple-converted-space"> </span></p>
+<p class="p4"><b>1， 短信交流只要求“低投资”，而且短信的交流更加低压力。<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">对于大多数情形，在你第一次打电话之前，需要发一系列“让你们彼此更加熟悉”的短信一一不是说要去吸引她，而是让她觉得你和她更加熟悉。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">通过最初的一些微信获得女生的投资，慢慢地她和你交流变得舒适起来，然后慢慢从发文字转变为发语音，让她熟悉你的声音，最后打电话就变得自然而然。而且一旦舒适感通过微信和之后的电话建立后，你们的约会就会成为必然。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">不过，或许你曾经听过你的女性朋友说：“她们讨厌男人只是发短信，而不打电话。”这是对于处于男女朋友关系中的女生而言；或者当一个女生真正喜欢上一个男人时。这时女生希望她们的男人打多点电话，而不是发微信。</p>
+<p class="p5"><br></p>
+<p class="p4"><b>2 拒绝习惯<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">如果你们并不熟悉，一开始就给她打电话，的确，她可能接电话，如果你很能聊的话，你可能会和她有一段很不错的交谈。但是，如果她和你还不是足够熟悉，她会不听电话，甚至会仅仅由于忙和忘记了回你电话。如果这些发生了几次，就会在她头脑中描绘了一幅潜在的图画，即你在迫切的需她。她的头脑中会开始建立一种“拒绝习惯”，即因为曾经拒绝过你，越来越倾向于拒绝你更多。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">如果，相反，你一开始发一些简单的微信给她，她不回复，你根本就没有损失什么。如果一个女生不回你短信，她在潜意识里只是对一些很微小的东西说“不”。而选择不听你的电话和不复你的电话比不回复你的短信，在潜意识里是个更大的“不”。她说的“不”越多，她也就越容易继续说“不”。反之亦然。如果她服从你，对你说“好的”越多，她就越容易在今后对你说“好的”。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>3， 在不熟悉以及心态不好时，打电话给女生会出现什么问题？<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">女生和你这个她所知甚少的男人聊天会紧张。她的紧张也让你感到紧张，从而让整个交谈变得尴尬和让人窒息。你没话可说，只能提出约会。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">她给出了一个借口拒绝，可能是真的，也可能不是。你感觉吸引不到这个女生了，所以开始扯一些有的没的，女生也感觉到了这段对话没有必要存在了。接着女生开始觉得无聊，一旦有机会，女生就会选择挂电话。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">这种情况反复出现在美女身上。在这一模式重复了千百次之后，她就几乎总是在男人打电话的时候以这种方式处理。当你和她不熟悉，马上打电话给她的时候，她几乎都会下意识的想“哦，不，又来了。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">你从她那获得的消极反应，是在为其他男人的错误买单。而且，即使她接了，你也需要有着很好的聊天能力，不过此时，压力全部在你身上，你很有可能聊得漏洞百出。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>4， 第一条信息怎么发？<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">首先时间应该 24 小时内。因为每天都有一堆男人给女生发微信，其中不乏有趣的男人，所以如果不及时发信息，她可能已经把你忘记。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">发第一条短信时，我们的目标不是一下子就让她喜欢上你，而仅仅是发起交谈。所以不要把发信息看做一场战争。如果你们第一次聊得很开心，你可以在第一条短信中提一下你们第一次见面时的趣事，比如： “昨天打三国杀你居然连赢了三局，而且还能在一血的情况下反败为胜，借给我点运气吧，我今天考试！”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">对于你发的第一次短信来说，有一些关键点：<span class="Apple-converted-space"> </span></p>
+<p class="p4">1， 简洁。<span class="Apple-converted-space"> </span></p>
+<p class="p4">2， 不要做出要求她约会之类的事情。<span class="Apple-converted-space"> </span></p>
+<p class="p4">3， 避免非常礼貌。<span class="Apple-converted-space"> </span></p>
+<p class="p4">4， 避免充满感情。<span class="Apple-converted-space"> </span></p>
+<p class="p4">5， 不要问她让她逻辑性问题<span class="Apple-converted-space"> </span></p>
+<p class="p4">6， 不要问她会导致“是 or 否”回答的问题。</p>
+<p class="p5"><br></p>
+<p class="p4">目的很简单，就是让她读这条短信，微笑，加固你在她头脑中的印象。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p7"><br></p>
+<p class="p16"><b>初期联系技巧：<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">早期阶段短信和电话游戏的目的都是通过熟悉度来让她在交往中投资，换言之，取得小的“同意”来一直到获得更大的“同意”。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">早期短信规则的概要：<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>1， 早期总要发送不索求回报的短信<span class="Apple-converted-space"> </span></b></p>
+<p class="p5"><b></b><br></p>
+<p class="p4">“嗨，小静，很高兴认识你。你今晚有空一起吃饭吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">这就是一条提供了过多关注度，而且在早期发这种索取回报的短信是很不理想的。低关注度的短信，没有过多的压力，有最高的可能性获得回复。要记住，永远不可能确保有回复，但是低压力的短信会带来高回复率。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>2， 在早期，要尽可能地做出陈述而不是问问题。<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">陈述性的语言不一定要她回复，这样也不会在女生心中建立一种“拒绝习惯”。在早期，“不”这个词有着非常消极的影响。不要问她任何她可以回答“不”的问题。而如果你不去问问题，她就不可能对你说“不”一一想象一下每天她要对多少男人<span class="Apple-converted-space"> </span></p>
+<p class="p4">说“不”这个字吧！<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">下面的例子，就是因为违背了这个原则：<span class="Apple-converted-space"> </span></p>
+<p class="p4">屌丝：“hi，小静，今天过得怎样?”<span class="Apple-converted-space"> </span></p>
+<p class="p4">小静：“还好”<span class="Apple-converted-space"> </span></p>
+<p class="p4">屌丝：“想在周五一起晚餐吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">小静：“不好意思，我安排了已经。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">屌丝：“没事，那周六怎么样？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">小静：“我还有点忙，回头说。”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">此时，屌丝无论再会发什么短信，他的举动都很可能会被解读为饥渴。这一切都是由于在一开始，屌丝就抑制向女生索取回馈和“YES”。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p16"><b>开场白：<span class="Apple-converted-space"> </span></b></p>
+<p class="p17"><b></b><br></p>
+<p class="p4"><b>缺乏吸引力的男生都是怎么开场白的？<span class="Apple-converted-space"> </span></b></p>
+<p class="p5"><b></b><br></p>
+<p class="p4">在吗？在干嘛？吃饭了吗？睡了吗？等等。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">并不是说一定不要发这些问句，在你完全吸引她后当然也可以发。但问题是你处于准备 吸引环节。<span class="Apple-converted-space"> </span></p>
+<p class="p4"><b>这种开场白会给女生带来什么样的负面感觉？</b></p>
+<p class="p4">承担引导对话的责任。她期待的是男生承担起一种责任，一种让对话不无聊的责任，你很难去指望你刚认识的姑娘就承担起让你们对话有趣、有意思的责任。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">所以，我们需要去承担让对话有趣、有意思的责任。那一个好的开场白，应该是怎么样的呢？首先你要杜绝问句！要用<span class="s1">陈述句</span>去表达你目前的状态或者你想知道的事情。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">来我们举个例子！<span class="Apple-converted-space"> </span></p>
+<p class="p18">男：你吃饭了吗？<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：没 or 吃了<span class="Apple-converted-space"> </span></p>
+<p class="p18">男：怎么还没吃？or 好吃吗？吃了什么？<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：…………………………….<span class="Apple-converted-space"> </span></p>
+<p class="p11"><br></p>
+<p class="p18">晨熙情感：刚刚吃饱饭，今天烧的椒盐虾，味道恰到好处。（可以附上刚刚拍的椒盐虾相片）<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：我还没吃，我好想吃椒盐虾啊！<span class="Apple-converted-space"> </span></p>
+<p class="p10">我已经吃完拉，不过我还是喜欢白灼的。<span class="Apple-converted-space"> </span></p>
+<p class="p10">看上去很好吃的样子。<span class="Apple-converted-space"> </span></p>
+<p class="p10">下次求蹭饭。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p18">晨熙情感：其实椒盐虾很讲究的，首先虾要精心挑选肥美的，其次盐量和时间也很重要。下次决定加点辣椒试试。<span class="Apple-converted-space"> </span></p>
+<p class="p18">我每次都掌握不好白灼虾的时间，不是还没熟透就是太老了。<span class="Apple-converted-space"> </span></p>
+<p class="p18">实际上也很好吃哟，我都一口气吃了两碗饭。<span class="Apple-converted-space"> </span></p>
+<p class="p18">美味要分享的，我也要试下你的拿手绝活。<span class="Apple-converted-space"> </span></p>
+<p class="p4">接下去就很好聊拉，待会我也会继续展开接下来的内容。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">这个简单的陈述句除了之后能让你知道她是否吃饭之外，还能展示你擅长做菜，展现了有品位的生活。还为以后邀约一起做饭吃做好了铺垫。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">所以任何问题其实稍微花一分钟时间，都可以编写成一条陈述句，并且展示出你的一些趣味。不过也会有学员问，我以前已经搞砸我和女神的关系，发了这些没反应啊。具体更加细节的内容，会在我们的面授课里有详细提到。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">那我们来试一下丰富自己的问题。<span class="Apple-converted-space"> </span></p>
+<p class="p19">今晚有空吗？睡了吗？起床没？下班了吗？</p>
+<p class="p20"><br></p>
+<p class="p8"><b>4. 如何建立熟悉感，让话题不断<span class="Apple-converted-space"> </span></b></p>
+<p class="p21"><b></b><br></p>
+<p class="p4">我之前的一些学员也很有幽默感，可他们还是有个大问题，他们会问我：“我根本没办法和女孩子聊下去，因为我没有话题！”<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p16"><b>“泡饭 4 层话术”法<span class="Apple-converted-space"> </span></b></p>
+<p class="p17"><b></b><br></p>
+<p class="p4">那我这里给大家介绍一个方法，名叫“泡饭 4 层话术”法。泡饭 4 层话术法主要分为四个深度，越深就越厉害，但也越难掌握。我们先从第一深度讲起。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">第一层其实一般人都掌握了，也是最多人用的，我这里简单提一下，不建议实用。<span class="Apple-converted-space"> </span></p>
+<p class="p4"><b>第一层：简单的同意或者感慨下</b>。<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：我今天上班好累啊。<span class="Apple-converted-space"> </span></p>
+<p class="p9">男：真的么，那就好好休息一下。<span class="Apple-converted-space"> </span></p>
+<p class="p4">虽然这些会比一堆问句（如：为什么这么累呢？）好很多，但还是很普通的回答，而且<span class="Apple-converted-space"> </span></p>
+<p class="p4">无法拓展这个话题。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>第二层：关键词技巧</b>。<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：我今天上班好累啊。<span class="Apple-converted-space"> </span></p>
+<p class="p22"><span class="s2">男：我比你幸运拉，今天上班等于没上耶。</span>（“上班”作关键词，讲自己上班的事，就会<span class="Apple-converted-space"> </span></p>
+<p class="p22">留给对方很多疑问。）<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：这么好，为什么会这么幸运！！<span class="Apple-converted-space"> </span></p>
+<p class="p9">男：上午去参加一个实习生的毕业典礼，在附近的一间很有意思的地方吃饭，下午 4<span class="Apple-converted-space"> </span></p>
+<p class="p22"><span class="s2">点才回到办公室，5 点就下班了。”</span>（又制造了很多疑问，什么实习生，学校，有意思的地<span class="Apple-converted-space"> </span></p>
+<p class="p22">方吃饭，等等。）<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：这么好还能参加实习生的毕业典礼？or 很好奇那个吃饭的地方。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">当然，如果没问，根据上述谈话，有很多的开放话题可以捡起来聊。“是不是昨天偷懒，所以今天上班得多做？”或者继续那个实习生的事等。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">所以我们总结一下，所谓关键词法就是抓住对方某句话里的某个关键词拓展开来，然后自己在拓展的话里面多多加一些新的关键词，当然这些关键词你要换位思考下看看对方是否会感兴趣。通过不断的添加新的关键词，就能找到许多女生感兴趣的东西，从而增加聊天的有趣程度。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p5"><br></p>
+<p class="p4"><b>第三层：选择性话题法</b>。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p18">男：你除了自拍，该不会什么爱好都没了吧？（适当加一些表情）<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：哪有！！我还喜欢音乐。<span class="Apple-converted-space"> </span></p>
+<p class="p18">男：我也有所研究，是偏柔情疗伤类型还是摇滚躁动类型的呢？<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：人家温柔女子当然是柔情疗伤类型的拉。（女人感觉找到知音，表现兴奋。两人找到共同话题可以开始马拉松聊天。）<span class="Apple-converted-space"> </span></p>
+<p class="p11"><br></p>
+<p class="p4">所以我们来看看，当你们聊天聊到一些可以分类型的话题时候，你可以通过询问哪种类型来产生共鸣，然后就有一堆话题产生了。当然有时候你可以为了产生更多话题而不得不去百度这类内容，或者引导话题，分享你喜欢的类型。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>第四层：共情深入法。<span class="Apple-converted-space"> </span></b></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">第一个层次表示友好，第二层次我们聊得来，第三个是我们兴趣投机，成朋友了。第四个就是我们爱上了。通过对话，提出对方当时的情绪，找出导致这个情绪的根源，回馈中描述一个有类似情绪的事情，表达对对方情感上的理解（——提炼情绪，找出根源 ，回馈同项，表达理解）。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p10">女：我今天上班好累啊。<span class="Apple-converted-space"> </span></p>
+<p class="p4">首先，分析话里的情绪：累。运用关键词技巧，抓住“上班”“累”<span class="Apple-converted-space"> </span></p>
+<p class="p18">男：有人做过调查，93%上班的人每个星期平均 2.5 天会觉得很累。<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：我一定超过 2.5 天。这些天每天上班都觉得累。<span class="s1">（可以确定她的确上班累。）<span class="Apple-converted-space"> </span></span></p>
+<p class="p4">进一步探索：为什么上班会累？可用冷读确定具体原因。<span class="Apple-converted-space"> </span></p>
+<p class="p18">男：是你老板不好还是不喜欢你的工作？<span class="Apple-converted-space"> </span></p>
+<p class="p10">女：对阿，你怎么知道？是我老板。今天他让我一会做这个一会儿做那个，我觉得好烦。<span class="Apple-converted-space"> </span></p>
+<p class="p4">此时她已感觉你很了解她，向你打开了心菲。你发现，其实累是对老板不满意，导致工作不开心，才觉得累，而不是一般作体力活累的。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">抓住这个情绪线索：想象什么场景能够反映出又累又烦。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p18">男：就像自己是一头老黄牛，耕了一天地，却还被指挥来指挥去拉车。<span class="Apple-converted-space"> </span></p>
+<p class="p4">这里用比喻给她反馈了累烦的场景，让她进一步觉得你对她非常知心，从而更加打开内心。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4">我们来总结下，在第四层里面，最关键的就是要从情感角度出发，去产生共鸣。不过这个并不是随时都可以用，也要看场合的，一般来说你们要保证一定的熟悉度了，意思就是上面三个层次你都已经完成后，你才进入这个层次，而且也是要看时间的，不可能大白天和女生聊这些东西，最好是睡前这些时候。</p>
+<p class="p5"><br></p>
+<p class="p5"><br></p>
+<p class="p16"><b>泡饭暧昧话术<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">所有例子在自己用的时候都要适当的修改，贴合具体女生的情况再用。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>1.角色扮演。<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">用于你吸引住对方，对方不会主动找你的阶段。幽默开场不会显得自己低价值。<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：今天怎么不给朕请安？午后处决！<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：你是朕。那我是什么？<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：你是孽妃啊，以后可能会是贵妃，表现好了还可能晋升为爱妃哦，哈哈<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：切，我也不稀罕。<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：好！来人，把这奴才打入冷宫，永世不得吃朕亲手做的牛扒！<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>2.面对拉黑你朋友圈的妹子<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">搭讪后收号，有很多妹子会没安全感，感觉你是陌生人，拉黑你朋友圈，不给你看她的生活，为了缓解这种尴尬气氛，让对方放松警惕<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4">晨熙情感：恭喜你，发现了我的隐藏身份。<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：怎么说？<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：我是大内密探，专门负责调查逗逼的真实身份，朋友圈都没了。难道你怕被我发现吗？<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：没有啦<span class="Apple-converted-space"> </span></p>
+<p class="p4">这时候你马上转移话题，聊聊有趣的事物，让她对你产生兴趣，自然就会缓解尴尬<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>3.熟悉到暧昧阶段的调情开场<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">晨熙情感：你肯定是在拼命想我<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：你想多了···<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“多了”是谁？也是跟你一样的小逗逼吗？我不想她耶，想你<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>4.熟悉到暧昧的过度<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">你提出玩微信骰子，然后输的真心话大冒险，真心话的问题从拍了几次拖，几岁第一次， 喜欢什么体位逐渐问深入下去，语言进挪。但是如果对方稍微有点反感你的深入的话，可以说：“不是吧，真心话大冒险而已拉，不问这些就不好玩拉。”，或者继续问一些不太深入的话题，来缓和气氛。</p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>5.从陌生到熟悉<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">一般收了号后，她不会主动找你的情况下，或者正在建立熟悉感的情况下。<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：谢谢你<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：啊？为什么？<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：因为被窝里好热，但是你的态度好冷，一直忍住不找我，所以谢谢你帮我降温。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p8"><b>5. 惯例的运用<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">惯例需要平时多多积累，好的惯例需要自己改变修饰，贴合自己情况再用，而且需要多<span class="Apple-converted-space"> </span></p>
+<p class="p4">用，在用的过程中逐渐修改，以达到最完美状态。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>1.海马惯例<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">适合：已经进入建立舒适感，进入暧昧阶段。<span class="Apple-converted-space"> </span></p>
+<p class="p4">场景：吃饭或者闲聊等较私密空间<span class="Apple-converted-space"> </span></p>
+<p class="p4">惯例：伸出一个手指头弯曲后，问目标：“你知道这是什么吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“blabla。。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“这是一只海马。”让对方跟你做同样的动作并且两手指头触碰。继续问目标：“你<span class="Apple-converted-space"> </span></p>
+<p class="p4">知道这又是什么吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“blabla。。。。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“这是两只海马在亲亲。”目标笑<span class="Apple-converted-space"> </span></p>
+<p class="p4">接着五只手指同时弯曲并要求目标做同样的动作，接着十指紧扣。<span class="Apple-converted-space"> </span></p>
+<p class="p4">接着说：“这是是只海马在抱抱。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">牵手成功。释放与否看目标得反应以及直觉。建议牵一会即释放。<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>2.许愿惯例<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">适合：已经进入暧昧区，牵手并且希望继续进挪。<span class="Apple-converted-space"> </span></p>
+<p class="p4">场景：两人并排坐，最好是安静的室外空间。<span class="Apple-converted-space"> </span></p>
+<p class="p4">惯例：PUA：“你知道吗，听说今天是许愿日，愿望特别灵。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“blabla。。。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“你闭上眼睛，许个愿试试。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生服从。你直接亲上去。<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“你干嘛？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“你真调皮，居然许这样地愿望。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">最后一句气氛可以轻松诙谐，也可以略带深情。取决于个人风格。</p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p4"><b>3.早餐惯例<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">适合：微信聊天进入暧昧暗示，调情。<span class="Apple-converted-space"> </span></p>
+<p class="p4">场景：微信打压对方撒娇。<span class="Apple-converted-space"> </span></p>
+<p class="p4">惯例：晨熙情感：“blabla......，原来你这么凶残。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“才没有，我很可爱好吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“真的吗？那你得小心点了喔。”<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：“为什么？”<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：“我早餐最喜欢吃你这种类型的女孩了。”<span class="Apple-converted-space"> </span></p>
+<p class="p5"><br></p>
+<p class="p4"><b>4.抱紧惯例<span class="Apple-converted-space"> </span></b></p>
+<p class="p4">适合：刚进入暧昧阶段准备肢体升级。<span class="Apple-converted-space"> </span></p>
+<p class="p4">场景：肩并肩走路<span class="Apple-converted-space"> </span></p>
+<p class="p4">惯例：因为一些调侃话术导致女生粉拳你后。<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：你再打我我可是要报警的哦。<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：你有种就去报啊。<span class="Apple-converted-space"> </span></p>
+<p class="p4">晨熙情感：你不要后悔，我说到做到的哦。再给你次机会。<span class="Apple-converted-space"> </span></p>
+<p class="p4">女生：去去去。<span class="Apple-converted-space"> </span></p>
+<p class="p4">这时候你只需要用手搂住女生肩膀抱紧即可。女生一定会有点被吓到的看着你。然后你说：“你自己说让我抱紧的，问了你两遍了哦。”然后及时松开转下个话题即可。我们会不定期分享一些惯例，这次先分享 4 个，回去可以好好练习熟记下。<span class="Apple-converted-space"> </span></p>
+<p class="p6">（学习更多撩妹技能添加微信——晨熙情感）</p>
+</article>
+  </main>
+
+  <script>
+    (() => {
+      const input = document.querySelector('#viewerSearchInput')
+      const prev = document.querySelector('#viewerSearchPrev')
+      const next = document.querySelector('#viewerSearchNext')
+      const count = document.querySelector('#viewerSearchCount')
+      const hide = document.querySelector('#viewerSearchHide')
+      const show = document.querySelector('#viewerSearchShow')
+      const body = document.querySelector('.viewer-body')
+      if (!input || !body) return
+
+      let originalHtml = body.innerHTML
+      let hits = []
+      let activeIndex = -1
+
+      const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      const updateCount = () => {
+        count.textContent = hits.length ? `${activeIndex + 1} / ${hits.length} 处` : '0 处'
+      }
+      const setActive = (index) => {
+        hits.forEach((node) => node.classList.remove('active'))
+        if (!hits.length) {
+          activeIndex = -1
+          updateCount()
+          return
+        }
+        activeIndex = (index + hits.length) % hits.length
+        const node = hits[activeIndex]
+        node.classList.add('active')
+        node.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        updateCount()
+      }
+      const highlightTextNode = (node, keyword) => {
+        const text = node.nodeValue
+        const lower = text.toLocaleLowerCase()
+        const needle = keyword.toLocaleLowerCase()
+        if (!needle || !lower.includes(needle)) return
+        const fragment = document.createDocumentFragment()
+        let cursor = 0
+        let index = lower.indexOf(needle)
+        while (index !== -1) {
+          if (index > cursor) fragment.appendChild(document.createTextNode(text.slice(cursor, index)))
+          const mark = document.createElement('mark')
+          mark.className = 'search-hit'
+          mark.textContent = text.slice(index, index + keyword.length)
+          fragment.appendChild(mark)
+          cursor = index + keyword.length
+          index = lower.indexOf(needle, cursor)
+        }
+        if (cursor < text.length) fragment.appendChild(document.createTextNode(text.slice(cursor)))
+        node.parentNode.replaceChild(fragment, node)
+      }
+      const runSearch = () => {
+        const keyword = input.value.trim()
+        body.innerHTML = originalHtml
+        hits = []
+        activeIndex = -1
+        if (!keyword) {
+          updateCount()
+          return
+        }
+        const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT
+            if (node.parentElement?.closest('script, style, mark')) return NodeFilter.FILTER_REJECT
+            return NodeFilter.FILTER_ACCEPT
+          },
+        })
+        const nodes = []
+        while (walker.nextNode()) nodes.push(walker.currentNode)
+        nodes.forEach((node) => highlightTextNode(node, keyword))
+        hits = [...body.querySelectorAll('mark.search-hit')]
+        setActive(0)
+      }
+
+      input.addEventListener('input', runSearch)
+      input.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          setActive(activeIndex + (event.shiftKey ? -1 : 1))
+        }
+      })
+      prev.addEventListener('click', () => setActive(activeIndex - 1))
+      next.addEventListener('click', () => setActive(activeIndex + 1))
+      hide?.addEventListener('click', () => document.body.classList.add('search-collapsed'))
+      show?.addEventListener('click', () => {
+        document.body.classList.remove('search-collapsed')
+        queueMicrotask(() => input.focus())
+      })
+      updateCount()
+    })()
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="客户在线文档中心，提供类似飞书目录的静态文档浏览、全文搜索和移动端阅读体验。"
+    />
+    <title>晨熙研习社简介-全网情感课程详细目录</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">D</div>
+          <div>
+            <div class="brand-title">晨熙研习社简介-全网情感课程详细目录</div>
+            <div class="brand-subtitle">Feishu Mirror Docs</div>
+          </div>
+        </div>
+
+        <button class="new-doc-button" type="button">在线目录</button>
+
+        <nav class="doc-tree" id="docTree" aria-label="文档目录"></nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <button class="icon-button mobile-only" id="menuButton" type="button" aria-label="打开目录">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="search-box">
+            <span class="search-icon">⌕</span>
+            <input id="searchInput" type="search" placeholder="搜索文档标题、正文、标签..." autocomplete="off" />
+          </div>
+          <div class="topbar-links">
+            <a class="publish-link" id="adminLink" href="./index.html?edit=1">后台编辑模式</a>
+            <a class="publish-link hidden" id="adminLogoutLink" href="#">退出管理员</a>
+            <a class="publish-link" href="./DEPLOY.md">部署说明</a>
+          </div>
+          <div class="topbar-editor hidden" id="editToolbar">
+            <button class="editor-chip" id="editModeToggle" type="button">退出编辑</button>
+            <button class="editor-chip" id="undoButton" type="button">撤销</button>
+            <button class="editor-chip" id="redoButton" type="button">重做</button>
+            <button class="editor-chip" id="addDocButton" type="button">新增文档</button>
+            <button class="editor-chip" id="addChildDocButton" type="button">新增子文档</button>
+            <button class="editor-chip hidden" id="addLinkDocButton" type="button">新增链接文档</button>
+            <button class="editor-chip hidden" id="moveDocUpButton" type="button">上移</button>
+            <button class="editor-chip hidden" id="moveDocDownButton" type="button">下移</button>
+            <button class="editor-chip" id="saveDraftButton" type="button">保存更新</button>
+            <button class="editor-chip" id="versionHistoryButton" type="button">版本记录</button>
+            <button class="editor-chip hidden" id="restoreDraftButton" type="button">恢复草稿</button>
+            <button class="editor-chip hidden" id="clearDraftButton" type="button">清空草稿</button>
+            <button class="editor-chip strong" id="exportJsonButton" type="button">导出 JSON</button>
+          </div>
+        </header>
+
+        <section class="edit-status hidden" id="editStatus">
+          已进入后台编辑模式。你可以直接修改标题、正文、链接、目录顺序，并保存到线上文档库；保存失败时会自动转存本地草稿。
+        </section>
+
+        <section class="save-indicator hidden" id="saveIndicator">已保存</section>
+
+        <section class="hero hidden" id="homeView">
+          <div class="hero-copy">
+            <p class="eyebrow">无服务器 · 在线浏览 · 静态部署</p>
+            <h1>把飞书文档集合做成客户可看的在线文档站</h1>
+            <p>
+              内容从飞书授权导出，客户访问自有域名，不需要打开飞书链接，也不需要飞书账号。
+              左侧目录、正文阅读、全文搜索和附件入口都可以静态化部署到 Cloudflare Pages。
+            </p>
+            <div class="hero-actions">
+              <button class="primary-action" id="startReading" type="button">开始阅读</button>
+              <a class="secondary-action" id="openPlan" href="./DEPLOY.md">查看执行方案</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="status-row">
+              <span>目录状态</span>
+              <strong>可部署</strong>
+            </div>
+            <div class="metric-grid">
+              <div>
+                <strong id="docCount">0</strong>
+                <span>文档</span>
+              </div>
+              <div>
+                <strong>0</strong>
+                <span>后端服务</span>
+              </div>
+              <div>
+                <strong>1</strong>
+                <span>静态站</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="search-results hidden" id="searchResults"></section>
+
+        <article class="doc-panel hidden" id="docView">
+          <div class="doc-main">
+            <div class="doc-meta" id="docMeta"></div>
+            <h1 id="docTitle"></h1>
+            <div class="doc-tags" id="docTags"></div>
+            <div class="doc-content" id="docContent"></div>
+          </div>
+          <aside class="outline" id="outline" aria-label="本页目录"></aside>
+        </article>
+
+        <aside class="editor-drawer hidden" id="editorDrawer" aria-label="后台编辑面板">
+          <div class="editor-drawer-head">
+            <div>
+              <div class="editor-drawer-eyebrow">Backend Editor</div>
+              <h3 id="editorDrawerTitle">后台编辑面板</h3>
+            </div>
+            <button class="editor-close-button" id="editorDrawerClose" type="button">关闭</button>
+          </div>
+
+          <div class="editor-drawer-body">
+            <label class="editor-field">
+              <span>文档标题</span>
+              <input id="editorDocTitle" type="text" />
+            </label>
+
+            <label class="editor-field">
+              <span>文档类型</span>
+              <select id="editorDocType">
+                <option value="page">页面文档</option>
+                <option value="link">链接文档</option>
+              </select>
+            </label>
+
+            <label class="editor-field">
+              <span>分类</span>
+              <input id="editorDocCategory" type="text" />
+            </label>
+
+            <div class="editor-field-row">
+              <label class="editor-field">
+                <span>排序</span>
+                <input id="editorDocOrder" type="number" />
+              </label>
+
+              <label class="editor-field">
+                <span>是否显示</span>
+                <select id="editorDocVisible">
+                  <option value="true">显示</option>
+                  <option value="false">隐藏</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="editor-field">
+              <span>飞书原链接</span>
+              <input id="editorDocSourceUrl" type="text" />
+            </label>
+
+            <label class="editor-field" id="editorDocHrefField">
+              <span>链接地址</span>
+              <input id="editorDocHref" type="text" />
+            </label>
+
+            <label class="editor-field">
+              <span>标签（逗号分隔）</span>
+              <input id="editorDocTags" type="text" />
+            </label>
+
+            <div class="editor-divider"></div>
+
+            <label class="editor-field">
+              <span>内容块类型</span>
+              <select id="editorBlockType">
+                <option value="p">段落</option>
+                <option value="h2">标题 H2</option>
+                <option value="h3">标题 H3</option>
+                <option value="blockquote">引用</option>
+                <option value="image">图片</option>
+                <option value="file">文件</option>
+              </select>
+            </label>
+
+            <label class="editor-field">
+              <span id="editorBlockTextLabel">内容块正文</span>
+              <textarea id="editorBlockText" rows="8"></textarea>
+            </label>
+
+            <div class="editor-field-row">
+              <button class="editor-panel-button" id="editorApplyBlock" type="button">保存当前块</button>
+              <button class="editor-panel-button secondary" id="editorAddBlock" type="button">新增内容块</button>
+            </div>
+
+            <div class="editor-field-row">
+              <button class="editor-panel-button secondary" id="editorMoveBlockUp" type="button">当前块上移</button>
+              <button class="editor-panel-button secondary" id="editorMoveBlockDown" type="button">当前块下移</button>
+            </div>
+
+            <div class="editor-field-row">
+              <button class="editor-panel-button danger" id="editorDeleteBlock" type="button">删除当前块</button>
+            </div>
+
+            <div class="editor-divider"></div>
+
+            <div class="editor-upload-box">
+              <div>
+                <strong>上传并插入当前文档</strong>
+                <p>支持图片、PDF、压缩包和常见附件。图片会直接显示，PDF/附件会生成文件按钮。</p>
+              </div>
+              <label class="editor-field">
+                <span>选择文件</span>
+                <input id="editorUploadInput" type="file" accept="image/*,.pdf,.zip,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.md" />
+              </label>
+              <button class="editor-panel-button secondary" id="editorUploadButton" type="button">上传并插入</button>
+              <div class="editor-upload-status" id="editorUploadStatus"></div>
+            </div>
+
+            <div class="editor-divider"></div>
+
+            <label class="editor-field">
+              <span>链接文字</span>
+              <input id="editorLinkText" type="text" />
+            </label>
+
+            <label class="editor-field">
+              <span>链接地址</span>
+              <input id="editorLinkHref" type="text" />
+            </label>
+
+            <div class="editor-field-row">
+              <button class="editor-panel-button" id="editorApplyLink" type="button">保存链接</button>
+              <button class="editor-panel-button secondary" id="editorInsertLink" type="button">插入链接到正文</button>
+            </div>
+
+            <div class="editor-divider"></div>
+
+            <div class="editor-field-row">
+              <button class="editor-panel-button secondary" id="editorSaveDocMeta" type="button">保存文档信息</button>
+              <button class="editor-panel-button danger" id="editorDeleteDoc" type="button">删除当前文档</button>
+            </div>
+          </div>
+        </aside>
+
+        <aside class="inline-asset-editor hidden" id="inlineAssetEditor" aria-label="就地编辑内容">
+          <div class="inline-asset-editor-head">
+            <div>
+              <div class="inline-asset-editor-eyebrow">Inline Editor</div>
+              <h3 id="inlineAssetEditorTitle">编辑内容</h3>
+            </div>
+            <button class="editor-close-button" id="inlineAssetCancel" type="button">关闭</button>
+          </div>
+          <div class="inline-asset-editor-body">
+            <label class="editor-field">
+              <span id="inlineAssetPrimaryLabel">主内容</span>
+              <input id="inlineAssetPrimary" type="text" />
+            </label>
+            <label class="editor-field" id="inlineAssetSecondaryField">
+              <span id="inlineAssetSecondaryLabel">附加内容</span>
+              <input id="inlineAssetSecondary" type="text" />
+            </label>
+            <div class="inline-asset-editor-actions">
+              <button class="editor-panel-button secondary" id="inlineAssetDismiss" type="button">取消</button>
+              <button class="editor-panel-button" id="inlineAssetSave" type="button">保存</button>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <div class="admin-auth-modal hidden" id="adminAuthModal" aria-hidden="true">
+      <div class="admin-auth-dialog" role="dialog" aria-modal="true" aria-labelledby="adminAuthTitle">
+        <div class="admin-auth-eyebrow">Admin Access</div>
+        <h3 id="adminAuthTitle">进入后台编辑模式</h3>
+        <p class="admin-auth-copy">只有管理员可以编辑目录、标题、正文、链接和子文档。客户访问页面时不会进入编辑状态。</p>
+        <label class="editor-field">
+          <span>管理员密码</span>
+          <input id="adminPasswordInput" type="password" autocomplete="current-password" placeholder="请输入管理员密码" />
+        </label>
+        <div class="admin-auth-error hidden" id="adminAuthError">管理员密码不正确。</div>
+        <div class="admin-auth-actions">
+          <button class="editor-chip" id="adminAuthCancel" type="button">取消</button>
+          <button class="editor-chip strong" id="adminAuthSubmit" type="button">进入编辑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="version-modal hidden" id="versionModal" aria-hidden="true">
+      <div class="version-dialog" role="dialog" aria-modal="true" aria-labelledby="versionModalTitle">
+        <div class="version-dialog-head">
+          <div>
+            <div class="admin-auth-eyebrow">Version History</div>
+            <h3 id="versionModalTitle">版本记录</h3>
+            <p>查看最近保存的线上版本，必要时可以回滚到指定版本。</p>
+          </div>
+          <button class="editor-close-button" id="versionModalClose" type="button">关闭</button>
+        </div>
+        <div class="version-list" id="versionList">
+          <div class="version-empty">正在读取版本记录...</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/app.js" type="module"></script>
+  </body>
+</html>

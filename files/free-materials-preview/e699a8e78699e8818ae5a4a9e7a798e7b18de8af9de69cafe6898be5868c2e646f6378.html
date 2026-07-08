@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>晨熙聊天秘籍话术手册</title>
+  <style>
+    :root { --ink:#20242c; --muted:#6b7280; --line:#e5e7eb; --brand:#0b63ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; color:var(--ink); background:#f6f4ec; font-family:"PingFang SC","Microsoft YaHei","Avenir Next",sans-serif; }
+    .viewer-shell { max-width:980px; margin:30px auto; padding:44px 54px; background:#fff; border-radius:24px; box-shadow:0 24px 80px rgba(31,41,51,.12); }
+    .viewer-top { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; margin-bottom:28px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    h1 { margin:0; font-size:34px; line-height:1.25; letter-spacing:-.03em; }
+    .viewer-meta { margin-top:8px; color:var(--muted); font-size:14px; }
+    .viewer-back { flex:0 0 auto; color:#fff; background:var(--brand); padding:10px 14px; border-radius:999px; text-decoration:none; font-weight:800; }
+
+
+    .viewer-search { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 99999; display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: 10px; align-items: center; width: min(1120px, calc(100vw - 32px)); padding: 12px; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 18px 48px rgba(31,41,51,.18); backdrop-filter: blur(16px); }
+    body.search-collapsed .viewer-search { display: none; }
+    .viewer-search-toggle { position: fixed; top: 18px; right: 18px; z-index: 100000; min-height: 42px; padding: 0 16px; color: #fff; background: var(--brand); border: 0; border-radius: 999px; cursor: pointer; font-weight: 900; box-shadow: 0 12px 30px rgba(11,99,255,.24); }
+    body:not(.search-collapsed) .viewer-search-toggle { display: none; }
+    .viewer-search input { width: 100%; min-height: 48px; padding: 0 20px; color: var(--ink); background: #fbfaf5; border: 1px solid var(--line); border-radius: 999px; outline: none; font: inherit; font-weight: 800; }
+    .viewer-search input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(11,99,255,.12); }
+    .viewer-search button { min-height: 44px; padding: 0 16px; color: var(--brand); background: #eef4ff; border: 1px solid rgba(11,99,255,.18); border-radius: 999px; cursor: pointer; font-weight: 900; white-space: nowrap; }
+    .viewer-search button.viewer-search-hide { color: #8a5310; background: #fff7e6; border-color: #f1d39a; }
+    .viewer-search-count { min-width: 82px; color: var(--muted); font-size: 14px; font-weight: 900; text-align: center; white-space: nowrap; }
+    mark.search-hit { padding: 1px 3px; color: inherit; background: #ffe66d; border-radius: 4px; }
+    mark.search-hit.active { color: #fff; background: #f97316; box-shadow: 0 0 0 3px rgba(249,115,22,.18); }
+
+    .viewer-body { font-size:18px; line-height:1.85; overflow-wrap:anywhere; }
+    .viewer-body img { max-width:100%; height:auto; }
+    .viewer-body table { width:100%; border-collapse:collapse; }
+    .viewer-body td,.viewer-body th { border:1px solid var(--line); padding:8px; vertical-align:top; }
+    pre { white-space:pre-wrap; word-break:break-word; padding:18px; background:#f8fafc; border:1px solid var(--line); border-radius:14px; }
+    .fallback { padding:18px; background:#fff7ed; border:1px solid #fed7aa; border-radius:14px; }
+    .fallback a { color:var(--brand); font-weight:800; }
+    @media (max-width: 760px) { .viewer-shell { margin:0; border-radius:0; padding:24px 18px; } .viewer-top { display:block; } .viewer-back { display:inline-block; margin-top:14px; } h1 { font-size:26px; } }
+
+
+      .viewer-search { top: 10px; width: calc(100vw - 20px); grid-template-columns: 1fr 1fr 1fr; border-radius: 24px; }
+      .viewer-search input { grid-column: 1 / -1; min-height: 44px; }
+      .viewer-search-count { grid-column: 1 / 2; text-align: left; }
+      .viewer-search button { min-height: 40px; padding: 0 10px; }
+      .viewer-search-toggle { top: 12px; right: 12px; }
+
+
+  </style>
+</head>
+<body>
+  <main class="viewer-shell">
+    <header class="viewer-top">
+      <div>
+        <h1>晨熙聊天秘籍话术手册</h1>
+        <div class="viewer-meta">在线预览 · 来源文件：晨熙聊天秘籍话术手册.docx</div>
+      </div>
+      <a class="viewer-back" href="../../index.html#/文档目录-免费领取情感资料">返回资料页</a>
+    </header>
+
+
+    <section class="viewer-search" role="search" aria-label="文档内容搜索">
+      <input id="viewerSearchInput" type="search" placeholder="搜索本文内容，输入关键词后自动高亮" autocomplete="off" />
+      <button id="viewerSearchPrev" type="button">上一处</button>
+      <button id="viewerSearchNext" type="button">下一处</button>
+      <span id="viewerSearchCount" class="viewer-search-count">0 处</span>
+      <button id="viewerSearchHide" class="viewer-search-hide" type="button">隐藏</button>
+    </section>
+    <button id="viewerSearchShow" class="viewer-search-toggle" type="button">展开搜索</button>
+    <article class="viewer-body">
+<p class="p1"><span class="s1"></span><br></p>
+<p class="p2">一、<span class="Apple-tab-span">	</span>聊天前的准备要素<span class="Apple-tab-span">	</span>2</p>
+<p class="p2">二、<span class="Apple-tab-span">	</span>资源收集<span class="Apple-tab-span">	</span>2</p>
+<p class="p2">三、<span class="Apple-tab-span">	</span>微信聊天<span class="Apple-tab-span">	</span>3</p>
+<p class="p2">四、陌陌开场的话术<span class="Apple-tab-span">	</span>5</p>
+<p class="p2">五、后续开始阶段话题与话术<span class="Apple-tab-span">	</span>6</p>
+<p class="p2">六、前期互动话术与话题<span class="Apple-tab-span">	</span>7</p>
+<p class="p2">七、表达兴趣<span class="Apple-tab-span">	</span>12</p>
+<p class="p2">八、SOI<span class="Apple-tab-span">	</span>14</p>
+<p class="p2">九、角色扮演<span class="Apple-tab-span">	</span>17</p>
+<p class="p2">十、性张力话术（含约PAO）<span class="Apple-tab-span">	</span>17</p>
+<p class="p2">十一、冷读<span class="Apple-tab-span">	</span>18</p>
+<p class="p2">十二、 共吟话术与故事<span class="Apple-tab-span">	</span>19</p>
+<p class="p2">十三、 框架的设立<span class="Apple-tab-span">	</span>22</p>
+<p class="p2">十四、ASD打破<span class="Apple-tab-span">	</span>23</p>
+<p class="p2">十五、废物测试与IOD化解<span class="Apple-tab-span">	</span>27</p>
+<p class="p2">应对废物测试的方法：<span class="Apple-tab-span">	</span>27</p>
+<p class="p2">废物测试例子：<span class="Apple-tab-span">	</span>28</p>
+<p class="p2">十六、短信后续案例（话术流程）<span class="Apple-tab-span">	</span>29</p>
+<p class="p2">十七、星座话术<span class="Apple-tab-span">	</span>30</p>
+<p class="p2">世纪佳缘常用话术<span class="Apple-tab-span">	</span>33</p>
+<p class="p3"><br></p>
+<p class="p4"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p5">陌陌、探探签名：</p>
+<p class="p2">阅读或旅行，灵魂和身体必须有一个在路上、</p>
+<p class="p2">让一匹野马最担心的不是没有草原，而是开始讨厌孤独和寂寞</p>
+<p class="p2">经历再多的繁华，也抵不过最纯真的感动</p>
+<p class="p2">如果你只留意到她的外表，你永远也看不到她的内涵</p>
+<p class="p2">被动慢热型、喜欢行走、热爱生活、喜欢动物</p>
+<p class="p2">你也许认为我太疯狂，就像我认为你太平常</p>
+<p class="p2">我心房的新房客 陪我欣赏夕阳的金黄色</p>
+<p class="p2">带上七双袜子来找我 我们就能做一辈子的好朋友</p>
+<p class="p2">遗忘是最好的解脱、沉默是最好的诉说</p>
+<p class="p2">花样百出，意义不大</p>
+<p class="p2">I’m a Mr Waiting On. Never patient can’t you se</p>
+<p class="p3"><br></p>
+<p class="p6">陌陌、探探爱好：</p>
+<p class="p2">游泳、健身、所有球类运动、所有非球类运动、影视、乐手、音乐、文学、社交、小乘佛、摄影、攀岩、飙车、潜水、台球、旅游、瑜伽、冒险、美食、德州扑克、猫咪、汪星人、纹身、网球、滑雪、Hiking、改装车、乐器、晒太阳 听麻油叶</p>
+<p class="p3"><br></p>
+<p class="p2">陌陌个人说明：</p>
+<p class="p2">我的气球炸了。在一座塔里，那座塔，狭窄、干燥、塔顶通天。</p>
+<p class="p2">人的一生不在于活多久，而是那些让人怦然心动的时刻</p>
+<p class="p2">生命很短暂，让我们精彩的活</p>
+<p class="p2">只愿每一天都是发着光的恩典，所以勇敢行走</p>
+<p class="p2">凌晨十分、烤半斤腰子，为心碎歌唱</p>
+<p class="p2">绝对不是流氓 但我是专一的色狼 得谁一人心 生死不相离 只好色、不花心，说脏话、不骂人，耍流氓、懂礼貌，不入党、不信教，讲正义、胸怀宽、心向善</p>
+<p class="p2">物质、精神、肉体、灵魂，时而统一、时而分裂。</p>
+<p class="p2">爱情是偶尔的涟漪，而自由是我的生命。</p>
+<p class="p2">时间在按下许多次快门，沉默里听见转动的秒针</p>
+<p class="p2">人生短短草木一秋，按自己想法活吧，望安好</p>
+<p class="p2">我真的不上镜</p>
+<p class="p2">风吹柳絮，茫茫难聚；我若能够与你停下去，我愿像一块扣肉，扣住梅菜扣住你手</p>
+<p class="p3"><br></p>
+<p class="p2">打招呼：</p>
+<p class="p2">你的头像很萌呀(对照片发表看法)</p>
+<p class="p2">傻傻两个人笑得有多甜</p>
+<p class="p2">签名不错（针对签名发表看法）</p>
+<p class="p2">名字好霸气（针对名字发表看法）</p>
+<p class="p2">眼睛圆圆的很可爱呀（针对细节发表看法）</p>
+<p class="p2">你第四张照片是哪个城市呀</p>
+<p class="p2">终于看到个顺眼的</p>
+<p class="p2">难得起来的那么早</p>
+<p class="p2">价值短信：</p>
+<p class="p2">吃喝玩乐，天地人和</p>
+<p class="p2">最近天气不错</p>
+<p class="p2">我们很近呀</p>
+<p class="p2">又有新电影上映啦</p>
+<p class="p2">附近XX很好吃哦</p>
+<p class="p2">过来喝一杯这么近</p>
+<p class="p2">你也在唱歌？</p>
+<p class="p2">我发现XX人很友善啊</p>
+<p class="p7">网络聊天话术</p>
+<ul class="ul1">
+  <li class="li8">聊天前的准备要素</li>
+</ul>
+<p class="p2">1、<span class="Apple-tab-span">	</span>各种软件想要妹子有窗口和你交流，那么最重要的是你所展示出来的第一眼印象，没有窗口一切都无从谈起。</p>
+<p class="p2">2、<span class="Apple-tab-span">	</span>那么怎么才能有个好的第一印象，让妹子对你感兴趣呢，展示面！因为妹子面对你一个陌生人，她最初所能了解你的唯一途径就是通过你的展示面来脑补你的交际圈子，生活水平，个人品味，还有最重要的外形（妹子所谓的眼缘O(∩_∩)O哈哈~）。</p>
+<p class="p2">3、<span class="Apple-tab-span">	</span>鉴于如果要和妹子挑起气氛，所以你需要看一些搞笑节目，丰富自己的聊资（这个幽默感是用来前期调节气氛的，后期只要连续过了3个服从性测试的话以后你就可以随便聊了，不过这时候你的幽默感应该也不会太差导致妹子对你失去兴趣）。</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">二、<span class="Apple-tab-span">	</span>资源收集</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2"><b>以下是最基本的各种社交软件上转到微信的话术</b></p>
+<p class="p3"><b></b><br></p>
+<p class="p2"><b>为什么要转微信？</b></p>
+<ul class="ul1">
+  <li class="li2"><b>其他社交软件的粘性不高，有些妹子可能当时觉得软件很好玩就下载了，过了一段时间就觉得上面的人傻逼太多就删了，所以转微信可以提高再和她互动的几率确保粘性</b></li>
+  <li class="li2"><b>现在基本上微信普及率达到90%以上，就是100个人当中也只有个别人没有微信，所以现在的流行趋势微信，而不是qq或者其他社交软件.</b></li>
+</ul>
+<p class="p2">世纪佳缘（传说中的新手村，因为上面都是有需求的人，不管是男人女人，都是以恋爱为目的）</p>
+<p class="p2">1、<span class="Apple-tab-span">	</span>世纪佳缘：我：有人说过你的头像很萌么。</p>
+<p class="p2">妹子：不管怎么回（回了就是有兴趣，除非是明显的iod）。</p>
+<p class="p2">我：（笑脸表情）微信多少，有时间一起喝杯咖啡。</p>
+<p class="p2">妹子：微信XXXX 或者 说不用微信一般用QQ。</p>
+<p class="p2">我：工作原因QQ只用来工作用，联系朋友一般还是用微信。</p>
+<p class="p3"><br></p>
+<p class="p2">探探（建议有一定的展示面/头像再去玩，因为探探非常拼展示面/头像）</p>
+<p class="p2">2、<span class="Apple-tab-span">	</span>探探：我：笑脸或者墨镜表情（测试展示面是否过关）。</p>
+<p class="p2">妹子：XXXX。</p>
+<p class="p2">我：你的眼睛好像在说一句话。</p>
+<p class="p2">妹子：什么呀？</p>
+<p class="p2">我：它说，主人主人对面的帅哥棒棒哒</p>
+<p class="p2">妹子：你真会夸自己。</p>
+<p class="p2">我：微信多少</p>
+<p class="p2">妹子：XXXX。</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">三、<span class="Apple-tab-span">	</span>微信聊天</p>
+<p class="p2">1、<span class="Apple-tab-span">	</span>微信开场：（其他软件转来的资源默认对你有ioi）</p>
+<p class="p2">通常可以丢个笑脸表情过去测试妹子是否有回应，有回应继续聊。无回应可两天后再表情测试，还是无回应的话 妹子应该是对你无兴趣，或者你的展示面不过关没吸引力。这时候下一个。</p>
+<p class="p2">2、<span class="Apple-tab-span">	</span>话题：</p>
+<p class="p2">可以根据妹子回复的关键字话题延伸或者通过朋友圈主动提供话题。开始可以引入不具有攻击性的第三方话题（比如：时尚、文学、星座、旅游、美食等等妹子感兴趣的话题）。适时加入DHV（高价值展示）。</p>
+<p class="p2">3、<span class="Apple-tab-span">	</span>IOI（兴趣指标）：</p>
+<p class="p2">在聊过一段第三方话题的时候，妹子可能觉得你是个有趣的人喜欢和你一起聊天对你不自觉产生了兴趣就会对你释放IOI（妹子嘴上说不会身体可是很诚实的）。IOI的表现：主动提供话题，问你问题，聊天时文字加表情，和你开始语音，和你逗笑等。</p>
+<p class="p2">4、<span class="Apple-tab-span">	</span>服从性测试（CT）</p>
+<p class="p2">当你察觉到IOI时，这时候注意发出CT，来测试妹子对你的IOI是否为真。CT的同时可以引导投资，比如：让妹子给你说早安（或者叫你起床），让妹子给你唱歌，让妹子给你PS照片（注意照片不能太LOW避免暴露DLV（低价值展示）），让妹子给你投资小东西（比如请你吃可爱多，出差给你带小礼物）等。</p>
+<p class="p2">5、<span class="Apple-tab-span">	</span>关系升高</p>
+<p class="p2">当你和妹子聊天感觉互动很好（这时候你聊天应该感觉到很舒适了，并且累计收到3个IOI过了3次CT），这时候就是升高关系的时候了，升高关系的时候可以假定一个关系先（比如叫老婆，或者爱妃之类的），妹子没反抗的话，你可以让妹子叫你老公（关系升高+CT+引导投资）。反抗的话继续DHV→IOI→CT（一般情况下不会这样）。</p>
+<p class="p2">6、<span class="Apple-tab-span">	</span>邀约</p>
+<p class="p2">聊天的最后一环，也是最后的目的。通过聊天引入邀约话题，这时候可能由于你和妹子的话题过多妹子没意识到你在约她，这时候一定要对邀约话题进行延续。不要越的话妹子会认为你只是呈口舌之快，然后被妹子列入无效目标。</p>
+<p class="p2">7、<span class="Apple-tab-span">	</span>安全感植入</p>
+<p class="p2">因为是通过网络聊天，所以妹子可能会有不安全感，所以你需要打破这种不安全感，让妹子看到更真实的你。比如：你从哪里来，是做什么的，朋友圈针对展示毕业证，你在加班不是无所事事，和同事玩耍的照片（不能太low），和朋友的聚会，等等。</p>
+<p class="p2">8、<span class="Apple-tab-span">	</span>框架</p>
+<p class="p2">框架这个东西，其实就是你和妹子互动的一个态度，你需要保持自己的态度，尊重别人和尊重自己的情况下先选择尊重自己，你是什么样的人就表现出来，同时隐晦的透露出你自己的人生价值观，妹子接受以后，她就会认为你就是这样的人（以后妹子会认为你就是这样的人，不会抓住这点无理取闹），保持框架的同时可以给妹子洗脑（太邪恶了）。</p>
+<p class="p3"><br></p>
+<p class="p2">四、陌陌开场的话术</p>
+<p class="p3"><br></p>
+<p class="p2">陌陌（应该在收集资源里面算慢的了，也是非常拼展示面的，不过现在陌陌已经开启了探探类似的功能。）</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>刚刚给学生讲课，中途头脑空白了一下，好丢脸（无意识短信）</p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>一个基佬，缠着不放，我只能在旁边玩手机……哭 （无意识短信）</p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>姑娘、你长发好看点还是短发---长发及腰了吗---时尚cosmo说头发顺的胸部会比较挺</p>
+<p class="p2">4.<span class="Apple-tab-span">	</span> 听说你这种脸型，比较旺夫--女：-----姑娘---你面若桃花</p>
+<p class="p2">5.<span class="Apple-tab-span">	</span>笑脸打招呼（一般常用这个，因为可以判断女生是对你有兴趣，还是对你说的话有兴趣）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">五、后续开始阶段话题与话术</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<ul class="ul1">
+  <li class="li2">女人发个笑的表情</li>
+</ul>
+<p class="p2">你可以回：我也笑了。</p>
+<p class="p2">女人就会问你：笑什么</p>
+<p class="p2">我： 我想起了一首歌----- 爱笑的眼睛</p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>出门捡宝了吗，笑得这么开心。</p>
+<p class="p2">笑得如此阴险，有什么企图。</p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>女人发尴尬或者汗的表情： 看你表情一下都绿了，你是不是不喜欢男人</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">六、前期互动话术与话题</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">1..面相，旺夫，。</p>
+<p class="p2">2.感觉你应该是个乖乖女---女----你感觉我呢---女----是看面相看出来的吗---女：是----除了这个还有什么---那你发一张近照，要五分钟之内新鲜出炉的哦亲—女人发图---姑娘、看面相是汗脚吧，</p>
+<p class="p2">3.女：你是哪的-----你让我想起出门时我妈给我叮嘱的一句话---什么话-----湖南老家还有2亩地，不行就回来，给你留着。</p>
+<p class="p2">4．<span class="Apple-tab-span">	</span>女人在展示自己的时候转话题：<span class="Apple-converted-space">  </span>是吗，你在干嘛呢----听歌----最近我喜欢睡觉前听一首歌---我为什么总在非常脆弱的时候，怀念你（莫文蔚、忽然之间）-------这首歌很有感触，</p>
+<p class="p2">5.姑娘，看你身材高挑，小时候是个女汉字吧</p>
+<p class="p2">6.女人IOD你（反抗、不服从：叫女人请吃饭女人不让）----我可是练过功夫的哟，我左龙头、右白虎，米老鼠在当中</p>
+<p class="p2">或者：告诉你我可是练过功夫的哟： 金钟罩、铁裤衩</p>
+<p class="p3"><br></p>
+<p class="p2">7.你万圣节都不用化妆的----女人：我长得这么像鬼吗----你可以扮演白雪公主-----女人：哈哈-----身边的小矮人----转移到：如果你是白雪公主的话，我肯定不是七个小矮人----女人：你还想当王子吗----我是那个左龙头、右白虎，米老鼠在当中的英俊小王子</p>
+<p class="p3"><br></p>
+<p class="p2">8.你真懂男人----女：啊我不懂，希望被懂----发张你照片，让我试着读懂你、要新鲜出炉的---要热乎的--- <span class="Apple-converted-space">  </span>热吧---来，我摸摸额头--热吗---除了感受到一股热量我还感受到了一样东西—女：说--说了你也不信----信---信任是这个世界上最稀有的奢侈品、竟然你这么信任我，我打算传授一门独家武功，如来神掌给你， 你只需要请我吃个饭就好了</p>
+<p class="p3"><span class="Apple-converted-space">    </span></p>
+<p class="p2">8.请问这位姑娘贵庚----女：你猜---自称我猜了女性朋友年龄之后，我女性朋友越来越少了，你还要我猜吗</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">9.女人不回复你：小样，不回我信息会长痘的。。------跟我聊天美容又养颜，连黄瓜钱都省了-------是不是得请问吃个饭呢</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">10.你北方人吗？-----我来自湖南，现在在深圳，升高176，体重135。非诚勿扰3号女嘉宾，你呢</p>
+<p class="p3"><br></p>
+<p class="p2">11.初恋惯例:</p>
+<p class="p2"><span class="Apple-converted-space">  </span>看你感觉家教挺严的-----家教很严，不允许谈恋爱太早，所以我的初恋就只推倒了小学三年级</p>
+<p class="p3"><br></p>
+<p class="p2">12. 工作-----很多朋友都说我的工作很刺激</p>
+<p class="p3"><br></p>
+<p class="p2">14. 跟女人聊到喜欢（爱）什么：我喜欢吃，喜欢笑，我喜欢旅游，还特别喜欢狗，我也喜欢楼下的香草摩卡，这么一看真的好博爱</p>
+<p class="p3"><br></p>
+<p class="p2">15.我喜欢的你肯定不喜欢----女人：说来听听了----我喜欢女人跟性—女人：汗-----说了你不喜欢嘛</p>
+<p class="p3"><br></p>
+<p class="p2">16.答对了奖励你一个coco-----女：coco香水吗-----coco奶茶</p>
+<p class="p3"><br></p>
+<p class="p2">17.坏人惯例：</p>
+<p class="p2">你不会是坏人吧-----<span class="Apple-converted-space">  </span>坏人惯例(小生我琴棋书画，诗词歌赋样样精通，这么优秀的人，哪里找)</p>
+<p class="p2">你不是坏人吧------<span class="Apple-converted-space">  </span>我不坏，只是会坏坏的笑</p>
+<p class="p2">18.女：HI----小生这厢有礼啦<span class="Apple-converted-space">  </span>(重新进入角色扮演的节奏)</p>
+<p class="p3"><br></p>
+<p class="p2">19.面惯例：今天做了个甜点、吃着吃着仿佛吃到了你的味道-----女人说：吃的什么甜品-----男：榴莲酥</p>
+<p class="p2">18.女人主动给你发玫瑰照片，： <span class="Apple-converted-space">  </span>唱：羞答答的玫瑰，静悄悄的开！或者： 唱：我会送你红色玫瑰<span class="Apple-converted-space"> </span></p>
+<p class="p3"><br></p>
+<p class="p2">19.前天和我姐电话，她说现在每天晚上，我姐夫每天回来吃完饭都带她去散步，手牵着手，她骄傲的说着，我挺羡慕的。</p>
+<p class="p3"><br></p>
+<p class="p2">我们羡慕和向往美好的事物并不是美好的事物本身，而是通过美好的事物对比和折射自己的不美好。虽然今年完成了一个小梦想，但是没有这种尘埃落定的感觉。（发朋友圈用）<span class="Apple-converted-space"> </span></p>
+<p class="p3"><br></p>
+<p class="p2">20.你有没有觉得有时候当我们一个人的时候，我想起一首歌，下一秒我们会遇见谁，谁也不知道<span class="Apple-converted-space">    </span>（分享感觉）</p>
+<p class="p3"><span class="Apple-converted-space">  </span></p>
+<p class="p2">猫惯例：<span class="Apple-converted-space">     </span></p>
+<p class="p3"><br></p>
+<p class="p2">21.我觉得女人有时候像猫，我姐姐家有只英短，姐姐给她买了很多玩具，往往，我们拿着这些玩具的时候，他不去搭理这些玩具，往往我拿一个绳子不停的抖，他就会一直跟玩具玩耍。如果我真真给他了，就不搭理这个玩具了，我觉得女人就是这样，你怎么看。当我坐在沙发上，在干别的事的时候，他就跳上来看着我，申一个懒腰，我看着她qianqian的样子。我就一把把她抱在怀里（KINO），抚摸着她的耳朵，毛发，它就哼哼的喘气。然后，他闭着眼睛，很享受的样子，他需要一个人保护她。<span class="Apple-converted-space">  </span>（可以叫女人X小猫，来抱着）----------我觉得他很像我</p>
+<p class="p3"><br></p>
+<p class="p2">22. 女人：吃了吗？---我没吃馒头，也没吃汤圆，我吃的是湾仔码头手工水饺，外婆的味道</p>
+<p class="p3"><br></p>
+<p class="p2">23.有没有人说你有一个特点------你的眼睛大而不魅，你的嘴唇红而不艳，你的身材肥而不腻</p>
+<p class="p3"><br></p>
+<p class="p2">24人在外地：像我这么绅士如果去深圳肯定给你山东老煎饼。（转换词、调侃、一种思维）</p>
+<p class="p3"><br></p>
+<p class="p2">岳父岳母惯例</p>
+<p class="p2">25.女人说她回家了之类的：帮我问候一下岳父岳母—女：谁是岳父、岳母----你不是姓岳吗，你爸不就叫岳父，你妈不就叫岳母（曲解）</p>
+<p class="p3"><br></p>
+<p class="p2">26.你今天不去约会啊(试探) <span class="Apple-converted-space">  </span>你是约会去了吧(试探) -----用于聊天中植入，进行信息收集与测试</p>
+<p class="p3"><br></p>
+<p class="p2">26.问：你去烧烤没有。或者发个烧烤的图给女人----大学的时候跟同学去南湖烧烤，看着阳光照射在湖面上，风吹过湖面水光粼粼，旁边的柳树摇曳，那感觉真好，感觉回到了江南的仲夏。（进入舒适感阶段、TD后用）</p>
+<p class="p3"><br></p>
+<p class="p2">27.昨天还跟其中的一位吃了顿饭，此人长得猪头大耳，极度肥胖，大学时还顺了我一条卫衣，至今尚未归还<span class="Apple-converted-space"> </span></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">七、表达兴趣</p>
+<p class="p3"><br></p>
+<p class="p2"><b>为什么要表达兴趣？</b></p>
+<p class="p3"><b></b><br></p>
+<p class="p2"><b>当女人前期对你有兴趣，你除了要对女生进行服从性测试判断这个兴趣真假之外，你还有对她的这份兴趣进行奖励，你要有这种奖品心里，鼓励女人继续这种兴趣的表达，可以拉近你和女生之间的关系</b></p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>寡人有疾，爱妃还不快来伺候（前期角色扮演）</p>
+<p class="p3"><span class="Apple-converted-space">  </span></p>
+<p class="p2">2.唱歌：我最亲爱的，最近过得怎么样啊（张惠妹歌曲：我最亲爱的）（表达）</p>
+<p class="p3"><br></p>
+<p class="p2">3.事物的两面性：无需求怎么做到：抓住一点，真诚的说出自己的需求、兴趣。比如：我也不是一个卖关子的人，至少我对你有好感，我才会过来说话（我才会跟你说这么多）吧，这点你应该也知道。（真诚的说出自己的需求）</p>
+<p class="p3"><br></p>
+<p class="p2">4.女：我知道我想要什么了，你寄给我-好呀，可以----男：把你寄过来吧，想你了！顺丰到付，走陆运（笑脸）--</p>
+<p class="p2">5.天气冷了，让关上灯的帅哥抱抱----女人：为什么要关灯----因为关灯后大家都一样啊（天气、下雨 比较冷聊几句即可用）</p>
+<p class="p3"><br></p>
+<p class="p2">6.有的人认识一辈子好像什么都不了解，有的人也许认识一天，一个眼神、一个动作都可以心照不宣</p>
+<p class="p3"><br></p>
+<p class="p2">7.微信真心话大冒险：真心话，剪刀石头布， <span class="Apple-converted-space">  </span>必须说真话，说假话生小孩没有小鸡鸡，女孩有小鸡鸡</p>
+<p class="p3"><br></p>
+<p class="p2">8.<span class="Apple-converted-space">  </span>1 –---女人：怎么了----刚刚想你了一下、昨晚梦到你了</p>
+<p class="p3"><br></p>
+<p class="p2">9.两百公里以外有一个人、可能说不上想念，脑海里还是会闪过一念 ------对我来说想念的独一无二的----想念对每个人来说感觉都是很特别的，对你的想念可能说出来平淡无奇，但她像山泉一般，静静流淌，绵绵不绝，只能用心慢慢体会</p>
+<p class="p3"><br></p>
+<p class="p2">11.唱歌：《传奇》<span class="Apple-converted-space">  </span>想你时你在天边，想你时你在眼前，想你 萌萌萌萌 萌萌</p>
+<p class="p3"><br></p>
+<p class="p2">12. 你小时候最大的梦想是神马，别告诉我想当公主啊亲。<span class="Apple-converted-space">  </span>那我就是王子。<span class="Apple-converted-space">  </span>你是需要个水晶鞋呢还是王子呢？------<span class="Apple-converted-space">  </span>女：我都想要------有些没素质的人骂我过王八犊子。我简称王子（互动聊天、也可用在约会中）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">八、SOI</p>
+<p class="p3"><br></p>
+<p class="p2">Soi（意图声明）</p>
+<p class="p2">SOI意图声明是一幅具体的、让两人享受的身体接触的情景：</p>
+<p class="p2">如果我们一起在海边看日出，我们会轻轻抱着你，我们开心的谈论养什么宠物。——SOI意图声明</p>
+<p class="p2">为了让气氛的更加亲密，SOI意图声明方式就是谈论接吻.</p>
+<p class="p2">常用的轻度SOI</p>
+<p class="p2">比如，“如果我吻你，你觉得我会给你的吻打几分，1到10分的话？”</p>
+<p class="p2">SOI意图声明作用： </p>
+<p class="p2">1. 让女孩头脑中出现和你亲密的画面——SOI意图声明<br>
+2. 表达出你的勇敢自信，她可以享受所有的过程——SOI意图声明</p>
+<p class="p2">一般来说女孩可能会拒绝你的SOI意图声明，但你不必在乎，因为那些拒绝没有什么实质意义。</p>
+<p class="p3"><br></p>
+<p class="p2">soi惯例</p>
+<p class="p2">1．<span class="Apple-tab-span">	</span>我发现你挺可爱的，渐渐的喜欢你了，真心的（可在约会中用、Soi）</p>
+<p class="p2">2．<span class="Apple-tab-span">	</span>我想你了，真的（可在约会中用、Soi）</p>
+<p class="p2">3．<span class="Apple-tab-span">	</span>跟你在一起那么久了，我们也有很深的了解。我觉得我们应该把心打开，我对你有好感，我相信你也是， 男人跟女人有时因太多的心照不宣错过了一些事。</p>
+<p class="p2">4．<span class="Apple-tab-span">	</span>歌曲：大乔小乔的“星座”：此刻呢，两个星座遥望星空，一个成都，一个内江，虽然不是很远，但是又不是很近，两个星座不能相逢。 我喜欢这首歌，因为他的旋律让我想起了童年，那种无忧无虑的生活。记住了在遥远的成都有一个我，在， 想，你（通过语音，先放一首歌“大乔小乔的“星座”给他，SOI）</p>
+<p class="p2">5．<span class="Apple-tab-span">	</span>女人消极的时候，：：：：：看到你微博，世界上除了爸爸没其他男人了，这是不对的，其实我并没有像你那样消极。男：你知道吗，其实我并不是一个多优秀的，也跟其他人一样在追求自己的幸福。但是会尽自己的全力去，而不是等幸福自己来敲门。我遇到了很多人一辈子都没经历过的事情，每次幸福将要来临的时候，却又突如其来离开，把我绊倒，但是做为男人，我还是要勇敢的站起来，继续追求想要的幸福。而且我是个特别容易满足的人，但属于我自己的小幸福却怎么也得不到（通过女人消极状态进行一个soi）</p>
+<p class="p2">6．<span class="Apple-tab-span">	</span>爱玲奶奶说过：无论幸福有多么远，我愿与你相伴，无论岁月有多么长，我愿放弃一切孤单陪你耍，总有一个人在山下，等着那个接她山上的人（兴趣SOI）</p>
+<p class="p2">7．<span class="Apple-tab-span">	</span>你在干嘛呢，突然觉得有点想你，本来觉得想人是件很无聊的事，可是不知道为什么想你了。（SOI）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">九、角色扮演</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">1. 啊想你了，我是忧伤的JAKE，rose，快来吧，我是芹菜，我做芹菜肉丝（角色扮演、泰坦尼克电影）</p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>男人的心里住着个母亲，女人的心里住着一个内裤外穿的超人。</p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>爱妃，还不前来伺候</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十、性张力话术（含约PAO）</p>
+<p class="p3"><br></p>
+<p class="p2"><b>性张力惯例，是暗示你们不是单纯的男女关系的意思</b></p>
+<p class="p3"><b></b><br></p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>唱：大象大象，你的鼻子为什么这么长---女：XXX-----男：我喜欢蜡笔小新，它的小象JJ好玩儿---女：流氓---男的看男的流氓神马----（聊卡通人物、简单性张力的拉手）</p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>对了，你一个睡觉晚上怕不怕---女：怕---你记得把被子盖好，凌晨4点我会从被子爬出来的 --我已经赤身裸体在温暖的床上（性张力、）</p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>性张力-----时尚杂志-----长发及腰了吗----看你头发还蛮顺，男人装上面说头发顺，胸部会比较挺</p>
+<p class="p2">4.<span class="Apple-tab-span">	</span>摸头发，头发还蛮顺（有弹性）时尚健康上面说头发顺，胸部会比较挺<span class="Apple-converted-space"> </span></p>
+<p class="p2">5.<span class="Apple-tab-span">	</span>唱歌：我愿意喂你-----吃东西</p>
+<p class="p2">6.<span class="Apple-tab-span">	</span>我现在藏在衣柜里，小心我半夜爬出来哦</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十一、冷读</p>
+<p class="p3"><br></p>
+<p class="p2">冷读前期少用，什么情况使用，在被吸引的情况下使用，增加信任的最快速的手段</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>虽说外表挺开朗，内心其实还是挺善良，如果说能遇到一个能说话的人，其实还是能走到你的内心世界的，但是需要彼此用心去交换，这个世界本应如此（冷读）</p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>不过我前前前女友就是射手座，还是挺合得来的，我觉得射手座蛮喜欢冒险的一个人，什么时候都喜欢新奇，（星座的冷读）</p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>冷读：hi，刚忙完，虽然和你接触不多，但我觉得你是一个表面看起来很坚强很有想法，但内心其实很敏感的女孩，甚至有些脆弱。别人觉得你很外向，和朋友关系相处比较和睦，但有时有什么心事烦恼会一个人放在心里不愿告诉别人的视觉型女孩。你会故意去隐藏，害怕别人伤害，其实那只是你怯生的伪装。或许人们都觉得你成熟懂事，但我更了解你。我可以从跟你的对话中看出你仍然是个小女孩。其实你内心非常渴望有个人能给你一个安全的港湾，一个属于你的不会变的安全港湾 （记得用心去体验跟女孩互动的过程）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十二、 共吟话术与故事</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>说了这么多，相信你也遇到过形形色色的人，我是真诚的，我希望你也是（框架）</p>
+<p class="p3"><br></p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>第一次读《少年维特的烦恼》应该是在大三一个无聊的午后。从三联买了这本书，在床上看了起来。想不到看完的时候，我已经泪流满面。</p>
+<p class="p2">　　</p>
+<p class="p2">　　感触特别深的，是维特的那种绝望，在社会上的绝望，在工作上的绝望，在感情上的绝望，特别触动当时的心情，因为那是大四下学期了，找了几份工作，但是对出去社会后工作，生活还是比较茫然的，因为自己也不知道作为通信工程师，以后怎么发展，职业规划是怎样的。</p>
+<p class="p2">　　工作后直到后来，重读此书，还是不能忍住痛哭流涕。</p>
+<p class="p2">　　但是，我想我们都可以比维特活得更坚强。</p>
+<p class="p2">　　为了爱和被爱，为了证明自己的自我价值，坚强地活下去。</p>
+<p class="p2">　　（PS：约会期间可以说大四的时候怎么样，那是工作没有落实到感触）</p>
+<p class="p3"><br></p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>除了化妆品、美瞳、各种包包以及几个老男人，生活中还有没有其他的东西让你驻足留念，即使偶尔一念</p>
+<p class="p3"><br></p>
+<p class="p2">4.“但是这就是巴黎早期的样子，那时候我们很穷，却很幸福。”</p>
+<p class="p2">《流动的盛宴》，欧内斯特•海明威</p>
+<p class="p2">5.　时间真的是件很可怕的东西，它可以改变一个人，让他变得坚强勇敢，抑或是摧毁一样人，让他变得软弱无能。坚强者如玛蒂尔德，尽管十年的风霜让她不再是优雅的小姐，但却让她懂得生活的艰辛，她最终尝到了亲手劳动还清债务的那种无比欣喜之情。而软弱者将在纸醉金迷的世界里永远沉沦或飞流直下三千尺地堕落下去</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">6.也行很多人只会看你照片，朦朦胧胧，皮肤很白，一双大眼睛、尖下巴，高鼻梁，很符合现在的一种审美，但是这种审美背后每个人他的的职业、他的的故事、心情，又会是怎么样的，又有几个人会考虑呢。</p>
+<p class="p3"><br></p>
+<p class="p2">7.这顿饭吃得开心吗，---女：还好—其实很多人会问你吃饭了吗，但是很少有人问你这顿饭吃得开心吗，他们玩玩忽略了这个人的感受，身边的闺蜜们会问你的男朋友多大，做什么工作，一个月挣多少钱，但往往跟你最好的那个闺蜜，她的第一句话是问你、他对你好吗？（IOI，深度内心聊天）</p>
+<p class="p2">8.你身边有一些追求者，有时候觉得有点多，有时候真心的觉得又那么的少，关上灯，划一个火柴，黑暗中看到自己的脸， 这一刻应该是最真实的自己，因为我们都在一直都再寻觅那根点亮我们内心的火柴！（冷读、加内心沟通）</p>
+<p class="p2">9.在这个城市有很多冷漠的人，包括身边的异性、姐们什么的、但是就是在你一个人、总会找到一些东西获得某些存在感，就像当下流行玩个微博、发个朋友圈啊，拍个东西发出来，其实我们都缺少的就是什么呢，就是存在感，哪怕能从一些评论中寻找到那么一丝存在感（共吟）</p>
+<p class="p2">10.你让我想起一句话----?---《飘》“不管怎么样，明天又是新的一天。”</p>
+<p class="p3"><br></p>
+<p class="p2">11.我到朋友那儿，他们家养了2只小狗，我去的时候，他们总是冲着我摇尾巴，他们跳到我身上，我总是这样摸摸他的头发，当时，他们就不动了，闭着眼，把自己降到很低，落在我的腿上，我不知道什么原因，他们会这样，也许他们需要安全感。（冷读）</p>
+<p class="p2">12.对了，你用香水吗----香水，当你走在一条街上的时候，闻到那种熟悉的味道，便让人红了眼眶或是想起了什么------我有一个习惯，我喜欢记录味道，有时候与暧昧无关，但有总觉得与它无法脱离，-----------我觉得coco lady和雅顿的绿茶会很适合你，虽然已经烂了几条街。</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2"><span class="Apple-converted-space">  </span>十三、 框架的设立</p>
+<p class="p3"><br></p>
+<p class="p2">框架基本含义是指一个人言行的潜台词，你讲话之中的潜在意义、周边情境、暗示、没有明讲的假设。比如”那我们什么时候去看电影“这句话的潜台词就是假设对方是愿意跟你去看电影的。</p>
+<p class="p2">当一个人的框架够强的时候，周围的人都会认为他做的事情是对的，并且会跟随他，进入他的框架，特别是在约会规则上，所以框架是一种强有力的把妹技巧。</p>
+<p class="p2">有时候你看到一对情侣吵架，强势的一方就会主导框架，弱势的一方则会跟随着。从极端的角度来讲，这个世界的规则都是强势者的框架形成的。</p>
+<p class="p3"><br></p>
+<p class="p2">【框架与把妹的关系】</p>
+<p class="p2">把妹达人常对女人设定的框架是我是万人迷，她应该喜欢我，我可能会给她机会，但她得符合我的要求，她得跟我有共同语言，而不是我在追求她。</p>
+<p class="p2">这样你带出来的气场就会影响到女生，让她也会觉得应该获得你的认同，从而进入她追求你的框架。</p>
+<p class="p2">如果你的框架太弱，自己都认为搭讪是耍流氓，那么你的声音必然迟疑怯懦，女孩甚至会骂你神经病。</p>
+<p class="p2">女人非常敏感，她能马上感知你的气场和框架，如果你不自信，她会本能地拒绝你。</p>
+<p class="p3"><br></p>
+<p class="p2">举例：</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>说了这么多，相信你也遇到过形形色色的人，我是真诚的，我希望你也是（框架）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十四、ASD打破</p>
+<p class="p2">ASD（反荡妇机制）</p>
+<p class="p2">完整定义： ASD是女性（尤其是年轻女性）为避免让人感觉“淫荡”或“过于容易得手”而经历的一种有意识或无意识的过程。</p>
+<p class="p2">ASD（反荡妇机制）是女人，特别是年轻女子，为了说明自己不淫荡或者不是随随便便的女子而表现出来的有意识或是无意识的行为。女人通常会走出她们所处的角色把自己说成是一个“单纯女孩”，甚至会表明自己对性关系的冷漠甚至是厌恶，女人在和男人发生性关系前会假意拒绝。这由女人的内部机制决定。它让女人确信自己不是那么容易被俘虏的。但事实却截然相反。把妹达人听到这样的言论通常只是听听罢了，不会深入去想，把它当真，不然彼此都会很沮丧。</p>
+<p class="p2">一个ASD（反荡妇机制）机制的例子就是，女人会特意强调一份关系浪漫的方面，对和性有关的话题轻描淡写。他们会故意说少自己过去有过的性行为的次数，或者会像这样说：“我不爱做那种事”，以此来保持在对方心目中纯纯女孩的形象。</p>
+<p class="p2">【女人发生asd的原理】</p>
+<p class="p2">在发生性关系前，女生的ASD（反荡妇机制）通常是一种象征性抵抗，用来表明自己已经试图阻止性行为的发生了，由此来减少自己内心来自社会压力的愧疚感。这种ASD（反荡妇机制）被PUA社区称为LMR（“最后一刻的抵抗”），是ASD最强的一种。</p>
+<p class="p2">性行为发生之后，女人的ASD（反荡妇机制）就会为自己辩护，比如，她们会说：“我也不知道怎么就发生了”，“是他一直坚持的”或者“我当时真的醉了”等等。把妹达人应该要考虑到女人的这种癖好，要勇于承担，将责任揽到自己身上，给女人找借口提供方便，这样性行为就会进行得尽可能顺利。</p>
+<p class="p2">年纪大一点的，或是经验丰富的女人对她们自己的性欲宽容了很多，不会很在意别人对她们的评价，因此使用ASD（反荡妇机制）制的时候会少些。当然大多数还是会小小的假意一番以维持自己的体面。</p>
+<p class="p2">需要注意的是ASD（反荡妇机制）的构建很大程度上和社会有关。这是感知在社会层面的表现，是为了让自己不被冠上“放荡”的恶名的结果。</p>
+<p class="p2">值得注意的是，ASD通常是由社会构建的。它是“社会”层面上的感知和被视作荡妇而带来的后果。谜男在一段罕见且现在已失传的视频中对它进行了解释：  “ASD和LMR。我们是如何有了所有这些缩略语的，是不是很有趣？又是由谁来确定它们的官方用语是什么呢？这两个单词仅仅指的两种不同的模式。ASD是女性保护自己所需的合理推诿。是她的社交雷达。她喜欢性，但又希望保护自己不会因为自己的行为而带来社会影响。ASD是女性体内的一种天生的生物触发器，目的在于保护自己不会怀上配不上她的男人的孩子。”</p>
+<p class="p3"><br></p>
+<p class="p2">ASD（反荡妇机制）的例子：</p>
+<p class="p2">她说今晚不想发生什么事情<span class="Apple-converted-space"> </span></p>
+<p class="p2">她不让你脱衣服<span class="Apple-converted-space"> </span></p>
+<p class="p2">她叫你停下来<span class="Apple-converted-space"> </span></p>
+<p class="p2">她不让你摸她下身</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">破解asd惯例：</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>我喜欢安妮宝贝的一句话：喜欢就要拥有它，不要在乎结果（ASD的回复，打破）</p>
+<p class="p3"><br></p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>其实我年龄越大我越害怕被欺骗，原谅我，心里收了很多伤，所以亦步亦趋，我很害怕受伤，在得到别人承诺之前害怕受伤害，以至于不敢付出我的真感情。因为真的伤不起了为什么我要显得花花公子，这样才能隐藏我脆弱的内心，每个人都有过去和回忆，你有，我也有，我不想再回到夜里黯然落泪的那种日子，但是，我知道我是男人，所以我尽可能的对你好，你想我接你下班，我接，你想吃爆米花，我们就去吃，你生气了，我哄你，你挂了我电话，我还是很担心你，我只想认认真真的谈次恋爱，和过往的不一样，我所做的这些这是自己付钱的认为测试你是不是真的喜欢我的方式，我是想和你发生关系么？想，但是这个对我来说不重要，我只是想占有你，让你成为我的女人，让我生命中的其他异性，刹然黯然失色，西我你懂我，仅此而已<span class="Apple-converted-space"> </span></p>
+<p class="p2">3. cc，说老实话，其实我年龄越大越怕被欺骗。原谅我，心里受过很多伤害，所以亦步亦趋，我很怕受到伤害，在得到别人承诺之前我不敢付出我的真感情，因为我真心伤不起。为什么我要显得像花花公子，感觉对感情满不在乎，感觉对妹子都是吊儿郎当？因为这样才能隐藏我脆弱的内心！</p>
+<p class="p2">在每个人内心深处都有一个小匣子，你打开它就会发现血淋淋的残酷，一个跟现在飞扬跋扈，目中无人，心高气傲完完全全不一样的我！那是一个曾经在学业事业上被人践踏过尊严，感情上被人深深伤害过的犟小子。你有过失恋后，整整3个月每天晚上都能梦到她，好几次还哭醒的经历吗？！好在我这人天生不服输，面对任何困难我都没有退后一步，也一步一步熬过来了。</p>
+<p class="p2">我想类似的回忆，每个人都有，你有我也有。我一点都不想会到夜里暗自神伤，独自流泪的日子了。可是当我遇到你，面对你这天真无邪善解人意古灵精怪的小丫头时，我突然发现原来世界是美好的，想想我们一起去看Vivian，你老威胁我，说我不对你好就让Vivian来找我，你那调皮的眼神;想想我们一起经历过的点点滴滴，还有我们未来还要去小岛上吃饭，这些都让我如沐春风，非常享受！我只想认认真真的跟你一起体验这美好的感觉，和过往所有的妹子都不一样。你是个好女孩，我想好好珍惜你。我想和你发生关系吗？想，非常想，因为跟你滚床单非常享受，但是，这对我来不重要。我只想占有你，让你成为我的女人，让我生命中的其他女人刹那黯然无光！！这就是我要po朋友圈的原因。希望你懂我，仅此而已。</p>
+<p class="p2">我该说的都说完了，语无伦次，不过说完后，我心里很舒坦。就这样。<span class="Apple-converted-space"> </span></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十五、废物测试与IOD化解</p>
+<p class="p3"><br></p>
+<p class="p2"><b>【废物测试】简单定义：</b></p>
+<p class="p3"><b></b><br></p>
+<p class="p2"><b>女人为判断他们的社会地位向男人抛出的测试，通常是无意识，有时有意识。它是“一致性测试”中很特殊的例子。很多时候女人的废物测试都是无意识的</b></p>
+<p class="p2">应对废物测试的方法：</p>
+<p class="p9"><b> 如果男人只看废物测试问题、要求或看似敌意的意见的表面，他就失败了，也失去和她进一步互动的机会。例如，女人说他对她而言太年轻或太老，或是要求他做些没必要的事。</b></p>
+<p class="p9"><b>废物测试最主要的应对方法是你回答问题的态度，女孩根本不在乎问题的答案，在乎的是你回答问题的态度。 Afc（搓男）经常会因害怕失去女人的芳心而掉进陷阱，过度服从女人提出的任何要求。他们并没有意识到他们这种尽一切力量换取女人好感的行为相当可怜无趣，掉进女人的应对废物测试陷阱中。</b></p>
+<p class="p9"><b>用法：不知道什么原因，今天有不同的女孩对我进行了大量地废物测试。</b></p>
+<p class="p2">废物测试例子：<span class="Apple-converted-space"> </span></p>
+<p class="p9"><b>废物测试例子1 女人对你说：“你来我这里吧。”这就是控制测试，如果你服从了，她就知道你比她价值低，你要追她，她就抛弃你。</b></p>
+<p class="p9"><b>废物测试例子2 刚认识不久（注意刚认识不久这个前提），女人就说：“我们去开个房聊天吧。”你这个时候如果相信了，你就落入陷阱，她想试探你是不是饥渴，是不是想和她上床。如果你说：“好啊。”她就抛弃你。相反，你说：“我不是这么随便的。”你就通过测试了。</b></p>
+<p class="p9"><b>废物测试例子3 “我不喜欢185以下的男人”，“呵呵，是啊，185，你要穿高跟才能和他接吻？”表明你没有为身高问题而退宿，而是自信地回应她。</b></p>
+<p class="p10"><b></b><br></p>
+<p class="p10"><b></b><br></p>
+<p class="p9"><b>IOD（无兴趣指标）是指一个女生表达出对一个男性不感兴趣的迹象或信号。在中国的把妹圈子中著名的PUA导师乐鱼就说过，男人应当以IOD去应对女人的IOD，然后再继续使用DHV去吸引女人</b></p>
+<p class="p10"><b></b><br></p>
+<p class="p9"><b>IOD是女性表现出没有兴趣和一个男人交往的信号，这信号是细微的，但有时候又很明显。无兴趣指标可以是口头上的，比如一个女人对你说：“你真没劲”或是“我已经有男朋友了”</b></p>
+<p class="p9"><b>IOD（无兴趣指标）也可以是动作上的，比如避免和你眼神接触、用身体语言表现对你的躲避。</b></p>
+<p class="p9"><b>非语言的IOD（无兴趣指标）比语言的IOD（无兴趣指标）更可靠。</b></p>
+<p class="p9"><b>很有必要意识到的是，IOD（无兴趣指标）不一定意味着女性就完全没有和你有性关系的兴趣。有时，IOD（无兴趣指标）只是女性自我保护的一部分，或者是女人设计出的用来测试男人框架的废物测试。</b></p>
+<p class="p9"><b>不管怎么样，遇到这种情况时，把妹达人最好勇往直前奋战到底，除非那个女人明确告诉你让你滚。</b></p>
+<p class="p9"><b>要攻克IOD（无兴趣指标）可以选择打压或是假性撤离。</b></p>
+<p class="p9"><b>如果IOD（无兴趣指标</b><b><i>）</i></b><b>是来自一个雌性领袖（例如闺蜜）可以是非常麻烦的事情，所以把妹达人应该在孤立目标前，先要要明确得到这个雌性领袖的认可才能继续游戏。</b></p>
+<p class="p3"><b></b><br></p>
+<p class="p2">破解惯例：</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>真心求死、满血不复活</p>
+<p class="p3"><br></p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>爱妃，几日不见，变得如此的矜持（面对一些IOD）</p>
+<p class="p3"><br></p>
+<p class="p2">3.<span class="Apple-tab-span">	</span>认识你之后，我明白一个道理，灰姑娘的故事总是那么的短暂(IOD、女人给你IOD可用这个回应)</p>
+<p class="p2">4.<span class="Apple-tab-span">	</span>男唱：你为什么背着我爱别人（女人给你IOD的时候用）</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十六、短信后续案例（话术流程）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">后续1：</p>
+<p class="p2">怎么没人包养我啊，我吹拉弹唱不错</p>
+<p class="p2">你喜欢夏天还是冬天-我喜欢九月份，因为每年9月我独有故事发生夏天的感觉是淡淡的黄色</p>
+<p class="p2">那时候的夏天有知了声，对吗</p>
+<p class="p2">那时候有2毛钱去买棒棒冰真是最幸福的事情</p>
+<p class="p2">所以我们今晚的主题是致青春还是那些年</p>
+<p class="p2">唱歌：是我想太多，。心疼我</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">十七、星座话术</p>
+<p class="p2">1.<span class="Apple-tab-span">	</span>双子座为人很随和，友善， 那我就是水平，爱闹，爱打爱笑的嘛</p>
+<p class="p3"><br></p>
+<p class="p2">2.<span class="Apple-tab-span">	</span>我觉得双子座的人很花心，不一定可靠。<span class="Apple-converted-space">  </span>双子座的人很难耐得住寂寞哦，你这会也耐不住寂寞哦。</p>
+<p class="p3"><br></p>
+<p class="p2">十七、邀约话术</p>
+<p class="p3"><br></p>
+<p class="p2">1.邀约话术：</p>
+<p class="p2">最近江湖上在疯传一条消息你知道么-------听说你会在这个周末的某一个灯火通明的夜晚与一个绅士共进晚餐 <span class="Apple-converted-space">  </span>而这个绅士恰巧姓XXX</p>
+<p class="p2">2. 我一会没事，我可以带你去个地方-----接我---我可以去接你呀，你要穿得可爱中带点性感哦</p>
+<p class="p2">唱歌 <span class="Apple-converted-space"> </span></p>
+<p class="p2">1 <span class="Apple-converted-space">    </span>唱歌：我说情爱的，为什么你不在我身边（表达IOI）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">2 <span class="Apple-converted-space">    </span>唱歌：《传奇》<span class="Apple-converted-space">  </span>想你时你在天边，想你时你在眼前，想你萌萌萌萌萌萌</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">3 <span class="Apple-converted-space">    </span>歌曲：大乔小乔的“星座”：此刻呢，两个星座遥望星空，一个北京，一个天津，虽然不是很远，但是又不是很近，两个星座不能相逢。我喜欢这首歌，因为他的旋律让我想起了童年，那种无忧无虑的生活。记住了在遥远的北京有一个我，在，想，你（通过语音，先放一首歌“大乔小乔的“星座”给他，SOI）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">4<span class="Apple-converted-space">    </span>歌曲：用心良苦 <span class="Apple-converted-space">  </span>唱歌：你的脸有几分憔悴、你的眼有残留的泪。 <span class="Apple-converted-space">  </span>（我看你有几分伤心，唱歌）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">5<span class="Apple-converted-space">  </span>说晚安：看不到你的笑我怎么睡得着</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">6<span class="Apple-converted-space">    </span>你有没有觉得有时候当我们一个人的时候，我想起一首歌，下一秒我们会遇见谁，谁也不知道 <span class="Apple-converted-space"> </span></p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">7<span class="Apple-converted-space">  </span>诶，我记得王力宏有首歌这样唱的：平凡而又普通 <span class="Apple-converted-space">   </span></p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">8 <span class="Apple-converted-space">      </span>电视剧《断奶》歌曲：那个爱笑的你，那个爱美的你，那个天真的你</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">9<span class="Apple-converted-space">        </span>唱歌：我说情爱的，为什么你不在我身边（表达IOI）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">10. <span class="Apple-converted-space">  </span>唱：大象大象，你的鼻子为什么这么长---女：XXX-----男：我喜欢蜡笔小新，它的小象JJ好玩儿---女：流氓---男的看男的流氓神马----（聊卡通人物、简单性张力的拉手）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">11. <span class="Apple-converted-space">        </span>男唱：你为什么背着我爱别人（女人给你IOD的时候用）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">12 <span class="Apple-converted-space">  </span>唱：一闪一闪亮晶晶，满天都是小星星………….（看到楼下超市小朋友坐摇摇车）</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">13.唱歌：我愿意喂你-----吃东西</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">14.诶，你让我突然象唱一首歌怎么办：只是在于人群中突然看了你一眼...----你在干嘛阿，是不是在沙发上修褪毛阿</p>
+<p class="p3"><span class="Apple-converted-space"> </span></p>
+<p class="p2">15.宅女阿，那昨天碰到你不是特别神奇阿，那我又想起了一首歌：缘分天空，美丽的梦-----我还以为你是夜猫子，白天睡觉，晚上唱歌</p>
+<p class="p2">SEX后：哇，好开心啊，又多了一个泡友</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">世纪佳缘常用话术</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+<p class="p2">1.我可以去接你呀，你要穿得可爱中带点性感哦</p>
+<p class="p3"><br></p>
+<p class="p2">2.一夜情很容易，多夜情很难，要看身体的摩擦是否能够擦出爱情的火花（说不定擦出个孩子，，额外赠品）</p>
+<p class="p3"><br></p>
+<ul class="ul1">
+  <li class="li2">女人说：结婚为前提</li>
+</ul>
+<p class="p11">男：你把我引沟里，让我说出真实的想法，你是个很有想法的女孩</p>
+<p class="p3"><br></p>
+<ul class="ul1">
+  <li class="li2">女人：要找一个先有爱再有性的男人----</li>
+</ul>
+<p class="p11">男：你说的是中国社会的普遍经验，我很尊重你的看法，幸福来源于每次与欲望的对抗，男人虽然是用下半身思考，但是如果他要想幸福，必须对抗欲望</p>
+<p class="p3"><br></p>
+<p class="p2">5.我看起来有那么饥渴么，其实来成都好几年了，创业也3年了，我一直没有归属感，我想要一份真正的感情，因为一个人，归属于一个城市，就像我现在一个人去买菜做饭，我希望以后可以有一个人收拾碗筷</p>
+<p class="p3"><br></p>
+<p class="p3"><br></p>
+</article>
+  </main>
+
+  <script>
+    (() => {
+      const input = document.querySelector('#viewerSearchInput')
+      const prev = document.querySelector('#viewerSearchPrev')
+      const next = document.querySelector('#viewerSearchNext')
+      const count = document.querySelector('#viewerSearchCount')
+      const hide = document.querySelector('#viewerSearchHide')
+      const show = document.querySelector('#viewerSearchShow')
+      const body = document.querySelector('.viewer-body')
+      if (!input || !body) return
+
+      let originalHtml = body.innerHTML
+      let hits = []
+      let activeIndex = -1
+
+      const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      const updateCount = () => {
+        count.textContent = hits.length ? `${activeIndex + 1} / ${hits.length} 处` : '0 处'
+      }
+      const setActive = (index) => {
+        hits.forEach((node) => node.classList.remove('active'))
+        if (!hits.length) {
+          activeIndex = -1
+          updateCount()
+          return
+        }
+        activeIndex = (index + hits.length) % hits.length
+        const node = hits[activeIndex]
+        node.classList.add('active')
+        node.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        updateCount()
+      }
+      const highlightTextNode = (node, keyword) => {
+        const text = node.nodeValue
+        const lower = text.toLocaleLowerCase()
+        const needle = keyword.toLocaleLowerCase()
+        if (!needle || !lower.includes(needle)) return
+        const fragment = document.createDocumentFragment()
+        let cursor = 0
+        let index = lower.indexOf(needle)
+        while (index !== -1) {
+          if (index > cursor) fragment.appendChild(document.createTextNode(text.slice(cursor, index)))
+          const mark = document.createElement('mark')
+          mark.className = 'search-hit'
+          mark.textContent = text.slice(index, index + keyword.length)
+          fragment.appendChild(mark)
+          cursor = index + keyword.length
+          index = lower.indexOf(needle, cursor)
+        }
+        if (cursor < text.length) fragment.appendChild(document.createTextNode(text.slice(cursor)))
+        node.parentNode.replaceChild(fragment, node)
+      }
+      const runSearch = () => {
+        const keyword = input.value.trim()
+        body.innerHTML = originalHtml
+        hits = []
+        activeIndex = -1
+        if (!keyword) {
+          updateCount()
+          return
+        }
+        const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT
+            if (node.parentElement?.closest('script, style, mark')) return NodeFilter.FILTER_REJECT
+            return NodeFilter.FILTER_ACCEPT
+          },
+        })
+        const nodes = []
+        while (walker.nextNode()) nodes.push(walker.currentNode)
+        nodes.forEach((node) => highlightTextNode(node, keyword))
+        hits = [...body.querySelectorAll('mark.search-hit')]
+        setActive(0)
+      }
+
+      input.addEventListener('input', runSearch)
+      input.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          setActive(activeIndex + (event.shiftKey ? -1 : 1))
+        }
+      })
+      prev.addEventListener('click', () => setActive(activeIndex - 1))
+      next.addEventListener('click', () => setActive(activeIndex + 1))
+      hide?.addEventListener('click', () => document.body.classList.add('search-collapsed'))
+      show?.addEventListener('click', () => {
+        document.body.classList.remove('search-collapsed')
+        queueMicrotask(() => input.focus())
+      })
+      updateCount()
+    })()
+  </script>
+
+</body>
+</html>

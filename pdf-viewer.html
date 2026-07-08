@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF 文档查看</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #f6f4ec;
+        color: #1f2933;
+        font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      header {
+        padding: 14px 18px;
+        background: #fffdf7;
+        border-bottom: 1px solid #e4dcc9;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 18px;
+      }
+
+      iframe {
+        display: block;
+        width: 100%;
+        height: calc(100vh - 57px);
+        border: 0;
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 id="title">PDF 文档查看</h1>
+    </header>
+    <iframe id="viewer" title="PDF 文档"></iframe>
+    <script>
+      const params = new URLSearchParams(location.search)
+      const file = params.get('file') || ''
+      const name = decodeURIComponent(file.split('/').pop() || 'PDF 文档')
+      document.querySelector('#title').textContent = name.replace(/\.pdf$/i, '')
+      document.querySelector('#viewer').src = file
+    </script>
+  </body>
+</html>

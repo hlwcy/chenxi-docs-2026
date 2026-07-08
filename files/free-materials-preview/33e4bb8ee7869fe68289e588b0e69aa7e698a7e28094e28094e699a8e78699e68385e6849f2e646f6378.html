@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3从熟悉到暧昧——晨熙情感</title>
+  <style>
+    :root { --ink:#20242c; --muted:#6b7280; --line:#e5e7eb; --brand:#0b63ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; color:var(--ink); background:#f6f4ec; font-family:"PingFang SC","Microsoft YaHei","Avenir Next",sans-serif; }
+    .viewer-shell { max-width:980px; margin:30px auto; padding:44px 54px; background:#fff; border-radius:24px; box-shadow:0 24px 80px rgba(31,41,51,.12); }
+    .viewer-top { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; margin-bottom:28px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    h1 { margin:0; font-size:34px; line-height:1.25; letter-spacing:-.03em; }
+    .viewer-meta { margin-top:8px; color:var(--muted); font-size:14px; }
+    .viewer-back { flex:0 0 auto; color:#fff; background:var(--brand); padding:10px 14px; border-radius:999px; text-decoration:none; font-weight:800; }
+
+
+    .viewer-search { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 99999; display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto auto; gap: 10px; align-items: center; width: min(1120px, calc(100vw - 32px)); padding: 12px; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 18px 48px rgba(31,41,51,.18); backdrop-filter: blur(16px); }
+    body.search-collapsed .viewer-search { display: none; }
+    .viewer-search-toggle { position: fixed; top: 18px; right: 18px; z-index: 100000; min-height: 42px; padding: 0 16px; color: #fff; background: var(--brand); border: 0; border-radius: 999px; cursor: pointer; font-weight: 900; box-shadow: 0 12px 30px rgba(11,99,255,.24); }
+    body:not(.search-collapsed) .viewer-search-toggle { display: none; }
+    .viewer-search input { width: 100%; min-height: 48px; padding: 0 20px; color: var(--ink); background: #fbfaf5; border: 1px solid var(--line); border-radius: 999px; outline: none; font: inherit; font-weight: 800; }
+    .viewer-search input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(11,99,255,.12); }
+    .viewer-search button { min-height: 44px; padding: 0 16px; color: var(--brand); background: #eef4ff; border: 1px solid rgba(11,99,255,.18); border-radius: 999px; cursor: pointer; font-weight: 900; white-space: nowrap; }
+    .viewer-search button.viewer-search-hide { color: #8a5310; background: #fff7e6; border-color: #f1d39a; }
+    .viewer-search-count { min-width: 82px; color: var(--muted); font-size: 14px; font-weight: 900; text-align: center; white-space: nowrap; }
+    mark.search-hit { padding: 1px 3px; color: inherit; background: #ffe66d; border-radius: 4px; }
+    mark.search-hit.active { color: #fff; background: #f97316; box-shadow: 0 0 0 3px rgba(249,115,22,.18); }
+
+    .viewer-body { font-size:18px; line-height:1.85; overflow-wrap:anywhere; }
+    .viewer-body img { max-width:100%; height:auto; }
+    .viewer-body table { width:100%; border-collapse:collapse; }
+    .viewer-body td,.viewer-body th { border:1px solid var(--line); padding:8px; vertical-align:top; }
+    pre { white-space:pre-wrap; word-break:break-word; padding:18px; background:#f8fafc; border:1px solid var(--line); border-radius:14px; }
+    .fallback { padding:18px; background:#fff7ed; border:1px solid #fed7aa; border-radius:14px; }
+    .fallback a { color:var(--brand); font-weight:800; }
+    @media (max-width: 760px) { .viewer-shell { margin:0; border-radius:0; padding:24px 18px; } .viewer-top { display:block; } .viewer-back { display:inline-block; margin-top:14px; } h1 { font-size:26px; } }
+
+
+      .viewer-search { top: 10px; width: calc(100vw - 20px); grid-template-columns: 1fr 1fr 1fr; border-radius: 24px; }
+      .viewer-search input { grid-column: 1 / -1; min-height: 44px; }
+      .viewer-search-count { grid-column: 1 / 2; text-align: left; }
+      .viewer-search button { min-height: 40px; padding: 0 10px; }
+      .viewer-search-toggle { top: 12px; right: 12px; }
+
+
+  </style>
+</head>
+<body>
+  <main class="viewer-shell">
+    <header class="viewer-top">
+      <div>
+        <h1>3从熟悉到暧昧——晨熙情感</h1>
+        <div class="viewer-meta">在线预览 · 来源文件：3从熟悉到暧昧——晨熙情感.docx</div>
+      </div>
+      <a class="viewer-back" href="../../index.html#/文档目录-免费领取情感资料">返回资料页</a>
+    </header>
+
+
+    <section class="viewer-search" role="search" aria-label="文档内容搜索">
+      <input id="viewerSearchInput" type="search" placeholder="搜索本文内容，输入关键词后自动高亮" autocomplete="off" />
+      <button id="viewerSearchPrev" type="button">上一处</button>
+      <button id="viewerSearchNext" type="button">下一处</button>
+      <span id="viewerSearchCount" class="viewer-search-count">0 处</span>
+      <button id="viewerSearchHide" class="viewer-search-hide" type="button">隐藏</button>
+    </section>
+    <button id="viewerSearchShow" class="viewer-search-toggle" type="button">展开搜索</button>
+    <article class="viewer-body">
+<p class="p1">兄弟，你好，我是晨熙，很高兴你能看这篇文章</p>
+<p class="p1">我先做下自我介绍：</p>
+<p class="p1">我从事情感教育行业已经有五年的时间了，至今为止，已经帮助超过3500名单身男性脱单</p>
+<p class="p1">目前是：《晨熙情感创始人》《ACI高级心理咨询师》《NLP高级执行师》《国家婚恋咨询师》</p>
+<p class="p1">经历：2014年接触恋爱学，深度研究过《M3模型》《五步陷阱》等等玩法</p>
+<p class="p1">自创课程有《魅惑术》《控心禁术》《最懂女人心》等等高阶技术</p>
+<p class="p1">擅长：快速吸引，长期关系，多重关系维护，快速打造个人魅力</p>
+<p class="p1">教学风格：以实战为主，理论为辅，不断的复制成功结果就会越来越成功</p>
+<p class="p1">我的微信是——晨熙情感</p>
+<p class="p1">下面进入文章的正题：</p>
+<p class="p2"><b>加微信：hlwcy608 <span class="Apple-converted-space">  </span>领取课程</b></p>
+<p class="p3"><b>第三节课：从熟悉到暧昧<span class="Apple-converted-space"> </span></b></p>
+<p class="p4"><b></b><br></p>
+<p class="p5">我们先来回忆下第一节课的内容，在熟悉感构建成什么样的时候，我们就可以进入暧昧了呢？其实每个人的评判标准都是不一样的，不过有个最低标准，就是女生开始会主动找些话题，还有接受你的玩笑然后还会主动开你玩笑，像个朋友一样就可以了。试想下，你平时和好朋友是怎么愉快的交流的？那么你就要构建成这样的一种状态。记住一定要保持时刻的尊重、舒适和轻松。不然你会给与女生压力，让你们关系变味。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">那接下来我们来说说从熟悉到暧昧的一开始阶段，男人最容易犯的问题。<span class="Apple-converted-space"> </span></p>
+<p class="p7"><b>1 需求感与犯错后<span class="Apple-converted-space"> </span></b></p>
+<p class="p8"><span class="s1"><b>需求感的可怕摧毁力 </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">一开始我先讲个例子，来阐述需求感带来的摧毁力，要知道，需求感绝对是除了“不干净”之外，让一个姑娘讨厌你的最大原因。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">曾经有一个在美国留学的朋友咨询我说：他前段时间在华人圈子里认识了一位女生，很快的就啪啪啪了，并且持续的一个多月的时间，后来女生突然很严肃的约我朋友出来谈些事，大意是：<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">“咱们两不能再这样下去了”。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">我这朋友平时生活中女生朋友也不多，这句话无疑如同晴天霹雳，他问：“为什么？”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">姑娘对付着说了一句：“你不够喜欢我，你只是想和我啪啪啪而已”。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">他纠结着这句话，想了好几天，得出了结论：我确实不够喜欢她。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">想明白后的第二天，他搞了一大堆蜡烛摆了个爱心，在那个姑娘的房子门口，姑娘没什么表示；第三、四天他送了一个又一个的礼物，姑娘仍然没什么表示；一周后他在聚会上拦住姑娘，当着所有人表白了…</p>
+<p class="p6"><br></p>
+<p class="p5">他做的这一切，姑娘一点感动都没有，拒绝了他。而且，还拉黑了。拉黑后，他呼天抢地，到处想堵着这个姑娘，他觉得有太多话想说了，他太想证明他是喜欢他的，然后彻底砸了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">类似的事情你有没有做过？结果会和我这朋友一样？还是截然相反成功挽留了呢？<span class="Apple-converted-space"> </span></p>
+<p class="p5">“很多时候你自己做的所谓感天动地的事情，还把自己感动得一塌糊涂，只不过是在让姑娘更讨厌你罢了！”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">说完这个例子，大家对需求感是否有所了解了呢？很多人会和我说，老师我懂，就是要控制需求感嘛，但是我控制不住啊。因为弄懂和会做本身就是两码事。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">那我们先搞清楚需求感究竟是什么东西：<span class="Apple-converted-space"> </span></p>
+<p class="p5">情况 1：你和一个姑娘说，我喜欢你，她说你们不合适。回去后，你该干嘛干嘛。<span class="Apple-converted-space"> </span></p>
+<p class="p5">情况 2：你和一个姑娘说，我喜欢你，她说你们不合适。回去后，你憋了几百字的微信发过去，石沉大海；打电话，对方没接；你接着表决心——我会一辈子等你的。</p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">情况 1 不叫需求感，情况 2 才是，因为：<span class="Apple-converted-space"> </span></p>
+<p class="p5">和姑娘交往过程中，如果你做任何行为，为的是获得一个结果，那就是需求感；如果只是你想做，你觉得这样做了爽，有意思，管他后面发生什么，那就不是需求感！包括表白、送礼、写情书等一切行为，只要你不纠结结果，统统不算需求感！只会给你加分！<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">上面那个留学的哥们，真正让女生讨厌他的，不是他表示爱意，而是他不停的纠缠！因为他想要得到一个他所想的结果，而忽略了自己行为给对方带来的负面情绪！<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">所以这就是我在聊天技巧中经常强调的一点，就是当你说出一些暧昧或性暗示的话后，千万不要一直等待对方的回应或者纠结对方的回应，立刻转移话题，让女生强行默认暧昧，久而久之她会习惯你们这种气氛和感觉，最后甚至主动和你暧昧。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">当然平时如果你有 2 条线，那是最好的，这样那就不会太过于纠结，就算女生表现出抗拒，你也不会纠缠她，因为你还有另一个目标。记住这不是花心，首先女生生活中其实远远不止 2 个男生，其次你们都还没在一起，谈何来的花心，这只叫感兴趣。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>犯错后的处理手段决定你们的未来<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">其实你有没发现，人们之所以会表达出强烈的需求感，有些时候是因为犯错后的处理手法很差，你越想道歉祈求得到原谅，你就越会纠缠她，最后搞砸了。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p6"><br></p>
+<p class="p11">话说这个门徒已经是单身25年的IT男，居然能在晨熙七天的门徒课程找到女朋友</p>
+<p class="p12"><br></p>
+<p class="p11">想了解更多私密技术，可以咨询晨熙导师</p>
+<p class="p13"><b><span class="Apple-converted-space">   </span></b></p>
+<p class="p13"><b></b><br></p>
+<p class="p5">我可以给你一个最简单实用的处理方法——在和姑娘的约会过程中（确立关系之前），你做错了件事，只要你不觉得这件事情是错误，那么它就不算回事。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">面对错误的处理，新手的节奏是这样的：做错了事情——女生不开心——想解决错误，去道歉——女生还是不开心——反复道歉——女生更不开心<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">你犯错了，确实有很多话术处理，我在这里也一下和你讲不完，干脆讲最核心的：你做错了事情惹女生生气和讨厌时，要记住这只是一时的情绪；就像你昨天喝了点酒，很 high，但是你要是今天还是很 high，这是不正常；姑娘也是一样，昨天的错误，她睡一觉就忘了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">而最大的错误就是在犯了点小错误后尝试去解决（有时你甚至没犯错，姑娘故意测试你，你还是尝试去解决，那就更悲剧了），每一次去“解决”错误，都是对当时负面情绪的再一次唤起。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">我遇到过很多姑娘对我的指控——太花心啊，太不关心她啊，太不喜欢她啊等等——这些通通就一个方法，嘴巴上简单哄一下，然后无视，过几天，她就忘了，不然你能说啥？解释自己不花心？玩命证明你很关心她？这只会让人觉得你很假。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">高手的节奏是这样的：做错了事情——女生不开心——哄一下不哄第二下——过两天姑娘忘了——事情解决<span class="Apple-converted-space"> </span></p>
+<p class="p5">咱们男人血液中留着解决问题的基因，这点在约会中却是大忌：</p>
+<ul class="ul1">
+  <li class="li5">姑娘不会因为你解决了问题而爱上你</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">2，姑娘会因为你不停的想要解决错误问题而反感你。<span class="Apple-converted-space"> </span></li>
+</ul>
+<p class="p6"><br></p>
+<p class="p5">这时候，压抑住你想要证明自己，解决问题的冲动，一切逆境迎刃而解。记住，女人今天说很爱你，这辈子非你不可，你千万别当回事，因为过几天她就忘了；同样，今天女人说她很恨你，要你滚，你也别当回事，过几天她也能忘了。怕就怕在你不停的解决问题，每次尝试解决问题都是提醒她：“看，我曾经让你不爽过啊！你怎么还不说你原谅我了啊！？”</p>
+<p class="p6"><br></p>
+<p class="p5">姑娘往往没你想的那么你，也没你想的那么烦你。不能接受这一点，老去纠缠个结果，那就真烦你了；能淡定点，懂这一点，你就不会被她讨厌了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p7"><b>2. 三种节奏的把控<span class="Apple-converted-space"> </span></b></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">世间女人万万千千，每一个女人你的处理手段都会略有不同，那你们最后的关系就会有很大的差异。所以我们把男性与女性的关系分为三种类型：短线、中线和长线。不同的类别节奏是截然不同的。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">节奏越快，意味着她对你的吸引等级、熟悉程度越多。你可以通过更少的努力就这成和她的约会。而且你们之间的关系升级也会更快。节奏越慢，意味着你有更多的工作要做，因为她在给你号码时并没有被你吸引到或者根本不熟悉。你们之间必须一步一步来。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p10"><b>短线<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">当你对女生有高度的吸引和熟悉度时，可以走短线。你可以快速邀约，她也很可能会直接答应，你也可以快速的缩短你们的进度。对于短线，你可以快速的拉大尺度，频繁的发她微信打她电话。<span class="Apple-converted-space"> </span></p>
+<p class="p5">短线的判断标准：<span class="Apple-converted-space"> </span></p>
+<p class="p5">A</p>
+<p class="p5">) 发她微信后，她回复非常快。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">b) 你只是暗示见面，她欣然同意。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">c) 你发她一次前，她发了你两次微信。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">d) 你讲了性暗示的笑话，她和你一起开玩笑。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">e) 她暗示和你见面。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">f) 她问你等下你会做些什么。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>短线策略<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">短线已经对你有较大的兴趣，所以把短线变成约会很简单。一般来说，只要你不是表现太差，都会轻松过关。如果一个女生是短线，你可以较早的直接邀约。如果你什么都不做的话，短线就可能会变成中线或者长线了一一女人的情绪是会下降的。你完全可以直接这样说:<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">“这几天哪天有时间，我带你去吃 X XX，我最近好想吃呀。”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果你短信过头，短线也会变成长线。但是新手很难掌控这种度，所以为了保证新手不犯太多错误，那我们希望你的度还是循循渐进，只是对于短线来说，你可以加快这个循循渐进的速度。<span class="Apple-converted-space"> </span></p>
+<p class="p5">如果你一直在微信里和可以走短线的女生聊而错过了她给出的大量邀约机会，那么她会失去期望，从而变长中线甚至长线。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果你发了一条挑逗或者搞笑的短信她没有立即回复，不要道歉，也不要问她你做错了什么。</p>
+<p class="p6"><br></p>
+<p class="p5">不要经常发很长的回复。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">偶尔迟些回复微信，让她去猜你在想啥。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">不要总是邀约一一如果短线说没有时间，那就是没有时间。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">总而言之，对于短线要速战速决，时间拖长了会让她的兴趣下降—你永远不知道一个美女会在明天遇见谁。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>中线<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">大多数女生一开始都会是中线。中线意味着女生还不确定她多么喜欢你。根据你和她后续的情况。中线可以快速变成短线或者长线。短线的话，很明显女生对你有兴趣。长线的话，女生对你兴趣很少，也没什么兴趣跟你发展关系。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">而中线的话，你可能看到短线和长线的两种的迹象混合。女生的态度更加的摇摆不定，而此刻，你的男性魅力就更加重要了。所以在学习技巧的同时，提升自身魅力价值也是非常必要的。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">中线的来源分成三种。</p>
+<ul class="ul1">
+  <li class="li5">通过简单的交谈，然后认识的妹子。</li>
+  <li class="li5">她本来是短线类型，但是你太久才发微信或打电话给她，所以感觉减退，她不确定她是否还对你有兴趣，也不确定你是否对她有兴趣</li>
+</ul>
+<ul class="ul1">
+  <li class="li5">3，在处理长线过程中，恰巧因为某个点触碰到她的兴趣所在，然后有趣的聊了起来。<span class="Apple-converted-space"> </span></li>
+</ul>
+<p class="p6"><br></p>
+<p class="p5">中线的判断标准：<span class="Apple-converted-space"> </span></p>
+<p class="p5">a) 她和你开玩笑，回复你短信，但是拒绝见面。<span class="Apple-converted-space"> </span></p>
+<p class="p5">b) 你可能一会儿感觉不错而又一会儿感到搞砸了，因为她有时回复你，有时不回复。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">c) 她回复你的短信，接你的电话，但她从来不主动发你短信或者打你电话。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">d) 当你没话说了的话，她不会主动找话题。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">e) 当你试着把她引向性话题时，她直接转开话题。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>中线策略<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">当你面对中线时最重要的问题之一是：“我究竟想和她成为什么样的关系?我有多喜欢 她？”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果你的答案仅仅是想跟她发展短期关系，而没有任何建立长期关系的打算，你可以使用一个高风险而且高回报的策略—把中线当成短线对待。短线策略也可以对一个中线有效，<span class="Apple-converted-space"> </span></p>
+<p class="p5">但是也有很高的失去她的风险。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果你的答案是想发展长期关系，那我们有两个策略：<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">1. 时不时给她打打短时间的电话，或者微信尽量用语音聊天，让她熟悉你的声音。<span class="Apple-converted-space"> </span></p>
+<p class="p5">2. 微信内容尽量在“分享个人有趣的生活”上，以及找准机会表达你对她的欣赏来拉近关系，避免查户口式的问题。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">对于中线，在约会方面，可能在一开始她不太习惯一对一的约会，但是她不会拒绝一个多人参加的活动。所以，你并不需要每次都是单独约会。当你想约她时，可以做出具体的活动提议，而且即使她没有答应，也没什么大不了的，不要在意她的拒绝哦。</p>
+<p class="p6"><br></p>
+<p class="p8"><span class="s2"><b>例如: </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p9"><br></p>
+<p class="p5">我和几个朋友今晚去 XX 地方，你们也来跟我们一起吧。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">我们下周要在 XX 地方聚会，你和你的朋友们也一起来吧。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果她同意了，可以顺理成章地打电话给她确定相关的信息。而且，一个好玩的活动可以约好几个不同地方认识的女生，这会很有趣的，试一下。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">我再来复习强调一点：<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 在一开始多分享自己的生活经历<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 陈述而不是问问题<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 要问问题的话，尽量简单明了<span class="Apple-converted-space"> </span></p>
+<p class="p5">4) 不要问任何她“是”或“否”的无聊问题<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">一旦她和你的熟悉度开始升级，她会越来越热烈、频繁的回应你，你就可以约她出来了。你必须趁热打铁，机会之窗有时候只持续一段时间。<span class="Apple-converted-space"> </span></p>
+<p class="p8"><span class="s1"><b>长线 </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">长线简单来说就是女生几乎没有在和你的交谈中投入精力。长线在一开始会非常棘手，她通常会主动结束对话，甚至完全不理你。她几乎没有兴趣了解你，她对你的投资和好感都很低。你只能犯很少的错误，不然她会随时中止和你的交谈。有太多的原因为什么一个女生会是长线类型，无论你的水平有多么高，有许多因素是你无法控制的。例如:<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 她可能遇到了另外一个更有魅力更优秀的男人（用窗口理论解释下）<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 你只是很简单的收了她的号码（所以搭讪时候的话术很重要）<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 你拿到她号码后很长时间没有联系她（及时的联系）<span class="Apple-converted-space"> </span></p>
+<p class="p5">4) 她有些私人问题让她最近心情很不好<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">无论你的短信能力多么高超，你还是偶尔会遇到长线女生。如果你是新手，那么大多数的号码一开始将会是长线。因为你对于短信和微信的能力才刚刚上路。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">长线的判断标准：<span class="Apple-converted-space"> </span></p>
+<p class="p5">a) 她对你所有发的短信都只有很短的回复甚至不回复。<span class="Apple-converted-space"> </span></p>
+<p class="p5">b) 她对你的幽默没反应。<span class="Apple-converted-space"> </span></p>
+<p class="p5">c) 她要等几个小时或者几天以后才会回复你<span class="Apple-converted-space"> </span></p>
+<p class="p5">d) 她说她已经有男朋友了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">对于长线，你一定要非常有耐心，就像之前说的那样。如果你因为她的负面反应而带上情绪，那么你肯定会一败涂地。随着时间的推移，只要你避免犯很多男人的错误，长线会慢慢变成中线和短线，记住：兴趣+熟悉度。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p6"><br></p>
+<p class="p8"><span class="s1"><b>长线策略 </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">这里，我会教你一些转化长线的策略，但是概率并不是最高的一一有些长线就是转化不了。长线策略概括的讲就是“温水煮青蛙”。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5"><b>1. 不停地刷存在感，不断地出现在她的视野中<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">处理长线的一个不错的方法就是通过刷存在感的方式不断出现在她的生活中，偶尔发一分享生活的短信，要么搞笑，要么展示你的生活状态。这些微信的内容是随机的，但是每条微信发送的间隔至少要好几天。你至少有一半的微信应该是陈述句。如果她回复了，不要邀约。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">一些你可以发给长线的例子：<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 我刚碰到一个人和你长得一模一样<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 今天吃了一款超级美味的蛋糕<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 又来上海出差了，忙死<span class="Apple-converted-space"> </span></p>
+<p class="p5">在你获得足够的兴趣和熟悉度之前，把性暗示控制在最低限度。你只需要不时出现，让她了解你的生活，提醒她你还活着，直到她成为中线或者短线。对于长线，你完全可以慢慢来，这样显得你没有需求感而且生活很充实。<span class="Apple-converted-space"> </span></p>
+<p class="p5">在处理长线(短线和中线也一样)时很重要的一点是不要情绪化，长线很容易放你鸽子、不回短信、只回很简短的短信(或者是很无礼的短信)等等。在这种情况下你应该有这样的心态:她的行为不会对你的心情有任何影响，因为她现在还没有必要让你为其投入感情。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">2. 同时操作多个长线<span class="Apple-converted-space"> </span></p>
+<p class="p5">一次持有多个长线是个好主意，因为你永远无法确定长线什么时候能变成中线或者短线。因为你不知道这个女生生活中究竟发生了什么。你无法控制的事可能会让她从长线变成中线甚至短线（比如她和她男朋友分手）。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">3. 耐心坚持<span class="Apple-converted-space"> </span></p>
+<p class="p5">转化一个长线可能需要一周，也可能要几个月。关键在于你要不断让她意识到你的存在，还要耐心地坚持。时常发生的是：你不停地在她那刷存在感，然后某一天她突然接受了，你有了一个中线，可以开始根据她的情况对症下药了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">请一定注意：你不能让她的不回复，或者回应冷淡对你造成伤害。而且，绝对不要在终于出现转机时，询问或者提起之前的事，此非心胸宽阔的男人所为。女生也不喜欢这种小气的男人。</p>
+<p class="p6"><br></p>
+<p class="p8"><span class="s3"><b>3. 细节技巧 </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">这部分交给你一些高级技巧，虽然学会到掌握它们可能会花去你一些时间(技巧需要时间来掌握熟练)，但是当你得心应手之时，它们会发挥出很棒的效果。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>微信时间<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">在星期五或者周六晚上这个时间点，女人们通常出去聚会，这个时候给一个美女发短信不是个好主意。比较好的时间段是周一至周四下午和晚上。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">周日的晚上是最佳的选择。因为在这个时间点上，大多数人都独自在家里休息。正是在这种情况下，她更有可能在无聊的等待你的短信。更理想的时间段是晚上 8 点到晚上 11 点之间，这段时间，女生时不时会有莫名的空虚感。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这段时间是给中长线发短信的好时间，保持 3 天的间隔，刷存在感。而平时主要精力就放在短线身上，有时中长线的回复也会帮你分散一部分精力，以至于不会在短线上暴露太多需求感。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">信息不要太露骨，这些刷存在感的短信为的是让她开心一笑。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>测试兴趣等级<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">在你们整个的交往过程，其实就是一个全方面逐渐升级的过程—侧试兴趣点可以避免冒进，降低风险。具体操作方式为:丢出一些轻微的带调戏性的玩笑、暗示、邀约或者挑逗，来测试她是否已经“上钩”。</p>
+<p class="p5">如果她的反应是积极的，或者至少不反感，那么你就可以进一步深入，你们的关系也可以往更亲密的方向发展。如果她完全无视，或者表示反感，那就暂时慢一点你也不会损失什么。记住，越是短线，你越可以直接表达。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">我们举个实际例子：<span class="Apple-converted-space"> </span></p>
+<p class="p5">女生：“我还想睡会，好冷啊。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">我：“我只能委屈自己帮你去暖床拉。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">女生：“讨厌鬼，哼。”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这就是非常好的反应，你也应该知道，以后完全可以不这么礼貌了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">一些意外的突发情况：<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">有时女生会突然消失几个星期或几个月，即使她们对你感兴趣而且你也没做错任何事。其实女生并没变成长线，她只是太忙了。她仍然对你有兴趣的，所以请不要觉得是你的问题因此而纠结，这是吸引力最大的杀手。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">在这种时候，你的短信频率应该降低下来，千万不要因此暴露需求感了，不要让她觉得你因为没有了她的消息而沮丧或者内心失衡，让她觉得你有你自己的生活，而且也仍然关注着她。</p>
+<p class="p6"><br></p>
+<p class="p10"><b>逆转整个局面<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">这个只在女生对你有高度的兴趣下奏效。如果她在接触时没有情感上的投资或者是被你吸引，这个策略将不会有任何效果，而且女生将会忘了你，不再回复。这里，我们要用到反差的力量，比如：你在之前的整个过程中都表现得很阳光很好玩，你可以突然变得严肃，关键在于让她感觉到你和之前不一样了。当然，你不能无缘无故的这样做，而是因为她在微信中有一些可以被“误解”的行为。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">还记得当你给你心动的女孩子发过去一条可能犯错的短信后，女孩子生气或者不理你时，你心中的波动吗？你害怕是自己做错了什么，当她告诉你不是时，忽然你觉得一切都光明了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这里有一些你可以学习的方法，但是必须保证的是，她已经对你很感兴趣了：<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 你可以在她的某一条短信上反问她“你什么意思”，然后沉默一小会。<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 冷冷地回复“对”“随便”“嗯呢”，表现出你再也不关心她:<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 直接不回她的短信，直到她打电话过来解释。<span class="Apple-converted-space"> </span></p>
+<p class="p5">4) 回复的时间比平时拉长一点。<span class="Apple-converted-space"> </span></p>
+<p class="p5">5) 当她聊天表现的很有兴趣的时，并持续比较长的一段时间后，提出有事忙，晚点聊。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">小心不要做过头，如果你保持这种姿态太久，她会进入和你对抗的状态一一你应该交替使用这种方法，加上轻松有趣的短信。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这样做的主要目的不是为了去“惩罚”她，只是为了改变互动的热度让她多想。同时，也让她看到你有另外的一面。另外，敢于不服从女人的男人，对女人永远是有魅力的。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>正确的展示价值和自信<span class="Apple-converted-space"> </span></b></p>
+<p class="p8"><span class="s1"><b>展示价值 </b></span>（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">展示并不能让她爱上你，但是，会让她对你更加了解，而错误的展示—如吹嘘，是吸引的大敌。这里我们举个例子：<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">错误的方式：<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我办了健身年卡噢。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我篮球打得特别好。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我很擅长和人打交道。”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">正确的方式：<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我先去健身房了，一会儿再聊咯。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我约了人打球，晚上八点后再联系你呀。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“朋友请吃饭，结果路上堵车了，要迟到了！”</p>
+<p class="p6"><br></p>
+<p class="p5"><b>记住一定要通过侧面去展示你想展示的东西。这有几个小窍门：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">1) 你要展示的品质是次要的，或者只是附带一提的东西<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 绝对不主动说自己自身的品质<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 用具体的活动来让她自己得出结论而且，你想要展示任何一种吸引人的品质，都应该如此一一有钱人绝对不会主动说自己有钱。<span class="s4"><b><span class="Apple-converted-space">         </span></b></span></p>
+<p class="p10"><b>展现自信<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">真正的自信永远吸引女人，在一条短信里展示自信是很困难的，但是展现出不自信却很容易，自信的表达非常微妙，这里，给你几个自信表达的基本原则：<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 不要发太多‘呵呵’、‘哈哈’或者表情。<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 避免发太长的微信去争取她的注意力。<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 尽量去当首先结束对话的人。<span class="Apple-converted-space"> </span></p>
+<p class="p5">4) 不要每个问题都回答她，只回答你想回答的，不想回答的直接转移话题。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5"><b>如果你懂得偶尔的让她感觉到这样几点，你会很加分<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">1) 你和她合不来:<span class="Apple-converted-space"> </span></p>
+<p class="p5">当她热烈回应后，“可惜你不是我喜欢的类型，不然你还真是蛮可爱的”，用于中线和短线，可以早一点使用。<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 你们互相喜欢，但这不是好事。<span class="Apple-converted-space"> </span></p>
+<p class="p5">当她做出可爱的表情或者尝试说明一件事情一一“我越来越对你动心了，这样不好啊不好。”<span class="Apple-converted-space"> </span></p>
+<ul class="ul1">
+  <li class="li5">她在试图让你喜欢她。<span class="Apple-converted-space"> </span></li>
+  <li class="li5">当她主动展示她自己时一一“你在我心中越来越加分了。”<span class="Apple-converted-space"> </span></li>
+</ul>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p7"><b>4. 暧昧调情<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">调情是把话题和感觉引向亲密的艺术。如果你说新手，可能你会对于迅速的把话题引导向性而感觉到惊讶，只要你按照这部分教授的去做，调情可以发展得很快。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>正确心态<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">其实，微信是一个被你忽略的暧昧工具，在电话和短信上，女生会有一种你无法相信的安全感一一因为你和她没有直接面对面的谈性，也就意味着你们不可能在当下发生亲密关系—这会让她感觉到安心。但是，虽然微信上调情会比较容易，但是你更需要学会在现实生活中与她调情。</p>
+<p class="p6"><br></p>
+<p class="p5">而且要记住，并不是开放的女生才能调情，所有女人，只要你懂得调情，都可以与她调情。一定不要被女生所谓的“我是性冷淡”所迷惑。很多人会觉得“我的女神不会这样的，她不是这样的人”，这你就错了，她只是不和你调情，但是她会和别人调情，因为你放不开。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>调情优缺点<span class="Apple-converted-space"> </span></b></p>
+<p class="p13"><b></b><br></p>
+<p class="p5">调情是“高风险，高回报”的策略。如果起作用了，那就会迅速加深你们的关系，让你们更快的发展。这样极大的降低了在见面时需要做的“工作”，而且约会的时候变得不太尴尬和礼貌，有时候甚至可以直入主题。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">当然了，调情也有消极方面，错误或者过度的调情会立马让女生变成长线，女生会觉得你是个花花公子，甚至会认为你就是为了和她们亲密而已，还有觉得你也会用同样方法和很多女生亲密。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这对于特定的很开放很喜欢冒险的女生来说有很效果，但这会毁掉你和大多数高质量女生的关系。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">但是如果你跳过了一些重要步骤，比如熟悉度，信任感和舒适感，而去直接调情，这就像是你没有吸引女生却自以为已经吸引女生了。副作用就是女生会对调情的对话感到不舒适。 她们甚至会彻底不理你。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">有的男人在调情之前的所有事情都做对了，然后把事情搞砸了。因为当女生接受了她的暗示和调情，对话在一段时间内非常的不错，不过，男人却不知道中断这种对话或者转换话题。于是，所有的对话都是非常有性倾向的。他无法和一个女生进行正常的对话，无法享受没有性的幽默，无法深入交谈一一他只是不断地让对话更加的与性挂钩，女生可能把话题转向正常话题，然而男人又每次把话题转向性。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这种行为会极大的破坏掉氛围，更糟糕的是这会改变她对你的看法。她会开始觉得，你事实上是一个很久都没有过亲密关系，而且一提到性就控制不住的男人。这都是吸引力的大敌。我们要避免成为这种男人，保持对话的多样性，不要每次都把话题引向性，提升你把话题引向性的能力，也同时要提升你保持正常对话的能力。<span class="Apple-converted-space"> </span></p>
+<p class="p10"><b>正确的调情：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">调情是有风险的，所有确定你想要和她这到什么关系，以及你愿意为此所冒的风险是非常重要的，首先，你必须问你自己这些问题:<span class="Apple-converted-space"> </span></p>
+<p class="p5">1) 我愿意冒着失去她的风险做一次大胆的举动？<span class="Apple-converted-space"> </span></p>
+<p class="p5">2) 我只是想和她发生亲密关系，还是如果她从此不理我，我会纠结吗？<span class="Apple-converted-space"> </span></p>
+<p class="p5">3) 她在我的社交圈内吗，我和她调情是否会被发现？<span class="Apple-converted-space"> </span></p>
+<p class="p5">4) 熟悉感已经建立完全了吗？<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这些问题是正确的调情的关键问题。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果你在和一个你真的非常喜欢的女生谈话，而且希望成为你的女朋友的话，你要控制好调情的尺度，无论你短信和微信能力多强，也不要只是聊性和调情，这样会让女生觉得你只是想和她短期关系。</p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>调情中的关键概念:<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">越是短线，你可以越早的调情，中线你也可以冒险一试，但是，当女生对你的好感程度几乎为点头之交时，请不要调情。<span class="Apple-converted-space"> </span></p>
+<p class="p5">在短信和电话中有一样东西可以毁掉一切，那在错误的时间调情或者太急着调情。如果她对你感觉还很陌生，那么不应该调情。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p10"><b>安全的调情：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">在调情的前期，调情的程度和她舒适的程度要一致。一开始你应该考虑到她的舒适程度，即，她是否接受了你的调情，是否没有反感，然后再走的更深。你可以通过以下方法来看她反应来判断她的舒适层次:<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">抛出调情的笑话、评论、暗示、误解等来看是否上钩。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如果她和你一起玩笑，甚至主动把话题更进一步，那么这就意味着你们的关系可以快速的提升。在你刚开始的试探信息中，调情应该是非常微妙的，这样即使她没有上钩，你也不会有损失。而且如果你得到的是一个过于消极的回应，那就意味着你的节奏太快了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>微信或电话中中的调情话术：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">首先要记住调情话术的关键是先从小开始，然后慢慢变大。每一次她的默认或者正面反应都是对你的绿灯，为你打开通向目标的大门。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5"><b>初期的安全调情小话术：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">男生：“如果我不是同性恋的话，也许我们还会电。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">女生：“你是同性恋？”<span class="Apple-converted-space"> </span></p>
+<p class="p5">男生：“当然不是拉，你傻啊！”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“幸亏我是个好人，你太坏了。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“我本来想亲你的，但是亲不到！”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“你只喜欢我的人，不喜欢我的心，我伤心了。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“你再这样卖萌我就报警咯。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“虽然我也喜欢你，但是我不会随便和你发生什么的。”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">要记住这些更适合在微信上去说而不是面对面，在初期你需要更加小心的掩藏意图，让你的意图只透露一点点。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">调情的中期话术只有在她接受初期调情话术以后才能运用。记住，这是一步一步来的。</p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5"><b>中期的安全调情的小话术:<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">“看到你这张照片，我有点想把我的第一次给你了”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“咱俩下次见面，估计会……我都不敢见你了”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“你绝对是故意这样勾引我的里”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">记住，只要她进行了积极回复，或者是默认，即为接受了你这一阶段的调情。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">在你使用后期调情的技巧钱，请确保你已经走过第一和第二阶段了。如果她对第二阶段的调情话术认可，你就可以进入第三阶段的调情话术，直接而且大胆的诱惑。这一阶段的调情话术可以是开玩笑一样，也可以是直接的。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">后期的调情会越来越不安全，不过此时你也不用担心女生会离开你，因为你们彼此已经很熟悉和互相有兴趣了。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5"><b>后期调情的小话术:<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">“我上次送你走时应该亲你的。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“有本事来咬我啊”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“不知道怎么的，忽然想象到和你 kiss 的场景”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“你是个乖孩子，要是你和我共处一室，我会让你脸红<span class="Apple-converted-space"> </span></p>
+<p class="p5">“美女一般 XXOO 的功夫都很差。”<span class="Apple-converted-space"> </span></p>
+<p class="p5">“下次见到你的时候，你要小心咯。”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>关于调情话术的要点：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">在诱惑和调情上你需要不停前进，但是，要记住一点：进一步退一步。不要总是在调情的话题上推进。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">记住女生是情绪化的。所以不要因为你在一个晚上聊的很深入，然后在第二天也像“读档”一样的从深入聊起。你得重新预热。<span class="Apple-converted-space"> </span></p>
+<p class="p5">主动先停止调情。如果你调情而她阻止了你，或者不回复你，那么这是一个你发展太快了的信号。所以你最好是主动终止调情，这样不会显得你过于急切。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p10"><b>回顾一下，调情的主要因素：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">1) 长线、中线、短线的方法不一样。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">2) 她对调情的反馈一一当你试着调情的时候反应怎样。<span class="Apple-converted-space"> </span></p>
+<p class="p5">如果她默认或者反应良好，事情正向正确的方向发展。<span class="Apple-converted-space"> </span></p>
+<p class="p5">如果她给了你消极的反应，那么退回来，等你们更加熟悉后再继续。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<ul class="ul1">
+  <li class="li5">如果见面的时候，你们已经进入了较深的调情阶段，还是要记得逐步升温。</li>
+  <li class="li5">在调情的谈话和幽默和正常谈话间切换。<span class="Apple-converted-space"> </span></li>
+</ul>
+<p class="p5">5) 暗示但是不要明说。<span class="Apple-converted-space"> </span></p>
+<p class="p5">6) 太快调情你会有失去她的风险<span class="Apple-converted-space"> </span></p>
+<p class="p5">7) 如果你做得过头了，不要道歉。忽视你的错误，然后以后继续正常的和她交谈。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p7"><b>5. 第一次约会<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">两种常见错误:<span class="Apple-converted-space"> </span></p>
+<p class="p5">1.<span class="Apple-converted-space"> </span></p>
+<p class="p5">避免用很正式的步骤邀约，例如把约会弄成开会一样严肃。这样就造成了一本正经的气氛，用这个去邀约的话，不仅会让女生对见面感到紧张，而且还会放飞机，即使来了，也不利于你们之间情感的升高。你必须在邀约前接受这样一个信念：她和你在一起将会玩得很开心。因为约会也只是为了玩得开心。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">2.<span class="Apple-converted-space"> </span></p>
+<p class="p5">另一个让女生感觉不好的方法是：一开始就邀约一一邀约应该是聊天时顺带一提的东西，而不是像决断一样。<span class="Apple-converted-space"> </span></p>
+<p class="p5">应在聊天气氛一片和谐时提出见面：<span class="Apple-converted-space"> </span></p>
+<p class="p5">最好在到互动达到一个地步时进行邀约，比如:她大笑、完全享受与你互动的时候。女人永远都有感性的一面。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">因此，在她心情正好的时候约她，你就更有可能得到积极的反应。而最大的错误之一就是等到谈话都过了高潮，或者是完全没有任何谈话氛围时约她。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5"><b>举例</b>，你俩正在短信上打情骂俏，你可以这么说：<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">“对了，我得先去忙会了，你周四有空吗？”<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">约她出来是一个自然的过程，并不需要她很喜欢你，请记住，不需要。只要对你有兴趣且有一定熟悉感即可约出来了。不要想着能在微信里完成一切。<span class="Apple-converted-space"> </span></p>
+<p class="p5">你在用电话和短信约女生出来时，除了邀约，你可以说些好玩的事一一而不是一直在问有没空可不可以出来之类的。不需要问，如果她实在没空，她会拒绝你，你只需要像理所当然一样提出来就可以的，附带一些有趣的内容就可以了。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">如：“饿到不行拉，我现在在健身房，所以呆会和你一起吃晚餐。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">“待会我们去 xx 吃饭吧，那边的饮料超级好，对了你喜欢吃水果沙拉吗?<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">这样，让她的头脑去想些额外的事情，而不仅仅是在面对是否和你约会的决定。其实对女生提出任何要求时都应当如此，例如当你说“我喜欢你”时，会令女生不舒服，这就是为什么还要你在后面再加上“你太坏了!”一一它减小了压力，而且让她觉得可以轻松的回复你。<span class="Apple-converted-space"> </span></p>
+<p class="p8">（学习更多撩妹技能添加微信——晨熙情感）</p>
+<p class="p9"><br></p>
+<p class="p5">要记住远离严肃的气氛，让一切变轻松，这个很关键。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+<p class="p5">还有，邀约这个过程，在你们越熟悉的情况下，会越自然的发生一一不过，你需要在你们最热切的时候迅速邀约，要知道，情绪过了最高点后，就只会下降了。</p>
+<p class="p6"><br></p>
+<p class="p5"><b>见面前需要做的是：<span class="Apple-converted-space"> </span></b></p>
+<p class="p5">见面前一定要打个电话，让她先熟悉下你的声音，而且可以让被放飞机的可能降低。</p>
+<p class="p5">或者发个短信说，例如：“明天我们在 xxx 地方，我带你吃 xxxx。回复‘l’表示‘好’，<span class="Apple-converted-space"> </span></p>
+<p class="p5">回复‘2’表示‘不见不散’。<span class="Apple-converted-space"> </span></p>
+<p class="p6"><br></p>
+</article>
+  </main>
+
+  <script>
+    (() => {
+      const input = document.querySelector('#viewerSearchInput')
+      const prev = document.querySelector('#viewerSearchPrev')
+      const next = document.querySelector('#viewerSearchNext')
+      const count = document.querySelector('#viewerSearchCount')
+      const hide = document.querySelector('#viewerSearchHide')
+      const show = document.querySelector('#viewerSearchShow')
+      const body = document.querySelector('.viewer-body')
+      if (!input || !body) return
+
+      let originalHtml = body.innerHTML
+      let hits = []
+      let activeIndex = -1
+
+      const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      const updateCount = () => {
+        count.textContent = hits.length ? `${activeIndex + 1} / ${hits.length} 处` : '0 处'
+      }
+      const setActive = (index) => {
+        hits.forEach((node) => node.classList.remove('active'))
+        if (!hits.length) {
+          activeIndex = -1
+          updateCount()
+          return
+        }
+        activeIndex = (index + hits.length) % hits.length
+        const node = hits[activeIndex]
+        node.classList.add('active')
+        node.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        updateCount()
+      }
+      const highlightTextNode = (node, keyword) => {
+        const text = node.nodeValue
+        const lower = text.toLocaleLowerCase()
+        const needle = keyword.toLocaleLowerCase()
+        if (!needle || !lower.includes(needle)) return
+        const fragment = document.createDocumentFragment()
+        let cursor = 0
+        let index = lower.indexOf(needle)
+        while (index !== -1) {
+          if (index > cursor) fragment.appendChild(document.createTextNode(text.slice(cursor, index)))
+          const mark = document.createElement('mark')
+          mark.className = 'search-hit'
+          mark.textContent = text.slice(index, index + keyword.length)
+          fragment.appendChild(mark)
+          cursor = index + keyword.length
+          index = lower.indexOf(needle, cursor)
+        }
+        if (cursor < text.length) fragment.appendChild(document.createTextNode(text.slice(cursor)))
+        node.parentNode.replaceChild(fragment, node)
+      }
+      const runSearch = () => {
+        const keyword = input.value.trim()
+        body.innerHTML = originalHtml
+        hits = []
+        activeIndex = -1
+        if (!keyword) {
+          updateCount()
+          return
+        }
+        const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT
+            if (node.parentElement?.closest('script, style, mark')) return NodeFilter.FILTER_REJECT
+            return NodeFilter.FILTER_ACCEPT
+          },
+        })
+        const nodes = []
+        while (walker.nextNode()) nodes.push(walker.currentNode)
+        nodes.forEach((node) => highlightTextNode(node, keyword))
+        hits = [...body.querySelectorAll('mark.search-hit')]
+        setActive(0)
+      }
+
+      input.addEventListener('input', runSearch)
+      input.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          setActive(activeIndex + (event.shiftKey ? -1 : 1))
+        }
+      })
+      prev.addEventListener('click', () => setActive(activeIndex - 1))
+      next.addEventListener('click', () => setActive(activeIndex + 1))
+      hide?.addEventListener('click', () => document.body.classList.add('search-collapsed'))
+      show?.addEventListener('click', () => {
+        document.body.classList.remove('search-collapsed')
+        queueMicrotask(() => input.focus())
+      })
+      updateCount()
+    })()
+  </script>
+
+</body>
+</html>

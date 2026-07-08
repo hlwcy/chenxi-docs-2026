@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "provider": "supabase",
+  "projectUrl": "https://ueqtugtipcdouscvdssn.supabase.co",
+  "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVlcXR1Z3RpcGNkb3VzY3Zkc3NuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM1MDI1OTcsImV4cCI6MjA5OTA3ODU5N30.ZuyBtaGebodH2gS-Rw0xxjoSzhzrqI7eE24QsCMa1fU",
+  "publicSiteName": "晨熙研习社简介-全网情感课程详细目录",
+  "notes": "启用前请先在 Supabase 建表，并填入 projectUrl 与 anonKey。"
+}
